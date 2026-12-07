@@ -15657,6 +15657,7 @@
 +.countercentral.com
 +.countercity.de
 +.countercity.net
++.countercommon.com
 +.countergeo.com
 +.counterland.com
 +.counterlevel.de
@@ -17682,6 +17683,7 @@
 +.daraz.com
 +.darkartsyoga.com
 +.darki.sokolovelaw.com
++.darklinear.net
 +.darngavel.com
 +.darnuid.netflix.com
 +.das.deepsnitch.ai
@@ -23428,6 +23430,7 @@
 +.dataflow.hk.dk
 +.dataflow.mdrncapital.com
 +.dataga.diviandtamarijnaruba.com
++.datagrapes.com
 +.datagtm.apostou.bet.br
 +.datahighway-web.fancode.com
 +.datahossistore.hossishop.com
@@ -24945,6 +24948,7 @@
 +.dra.dragonwash.ro
 +.dragate-in-dc.heytapmobile.com
 +.dragate.dc.oppomobile.com
++.dragcal.com
 +.dragon.codemakes.art
 +.dragon.ecoshop.ee
 +.dragon.sh2.com
@@ -25305,6 +25309,7 @@
 +.dubodfpd.irtish-honey.kz
 +.ducati.euroshop.com.pe
 +.ducdaxuf.slik-bilen.dk
++.duckshelf.com
 +.ducoa.inthecompanyofdogs.com
 +.duda.raioxpreditivoacademy.com.br
 +.dude.l2bt.com
@@ -25949,6 +25954,7 @@
 +.eastcapelots.com
 +.easter-analytics.com
 +.eastpalms.com
++.eaststanders.com
 +.easy-hit-counters.com
 +.easy.fixoem.com
 +.easy.lv
@@ -26724,6 +26730,7 @@
 +.eifjk.bookpinch.com
 +.eifkea.lfmaquinaseferramentas.com.br
 +.eiftfa.fashionette.de
++.eightcolor.com
 +.eightgreens.com
 +.eighthlayer.net
 +.eiglvuts.eu.malinandgoetz.com
@@ -26828,6 +26835,7 @@
 +.elisi.anunciojuridico.com.br
 +.elissa.nelipresson.com
 +.elite-s001.com
++.elitealb.com
 +.elitebidder.com
 +.eliteclng.ericksonbuilt.com
 +.elitesolutions.adp401k.com
@@ -105768,6 +105776,7 @@
 +.stats.bigsim.de
 +.stats.bildconnect.de
 +.stats.bimbase.nl
++.stats.bingr.one
 +.stats.birdhaus.store
 +.stats.bjs.com
 +.stats.blackbird-automotive.com
@@ -123573,6 +123582,7 @@
 +.wst.brunabiscalchini.com.br
 +.wstat.ozon.ru
 +.wstats.ageverif.com
++.wstats.cyou
 +.wstfad.hausgold.de
 +.wstwkdxi.legehimlen.dk
 +.wsuqzu.armani.com
