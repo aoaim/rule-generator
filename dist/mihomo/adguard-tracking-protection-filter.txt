@@ -10025,9 +10025,11 @@
 +.auto-ping.com
 +.auto.boostpouchco.com
 +.autoaffiliatenetwork.com
++.autoanew.com
 +.autoappearancetraining.com
 +.autoaudience.com
 +.autocarinsurance.eurasc.org
++.autoeffort.com
 +.autoid.com
 +.autoimmunity.thermo.com
 +.autoimmunity.thermofisher.com
@@ -10052,6 +10054,7 @@
 +.automotive-business.vodafone.com
 +.automotive.autodeskcommunications.com
 +.automotive.kangan.edu.au
++.autoowns.com
 +.autotrack.studyquicks.com
 +.autspe.notino.hr
 +.auvto.venusetfleur.com
@@ -10538,6 +10541,7 @@
 +.bannerave.com
 +.banopz.superkancl.cz
 +.banstat.nadavi.net
++.banyanweb.com
 +.baptisttop1000.com
 +.barbarousbase.com
 +.barbatm.barbanegocios.com.br
@@ -11587,6 +11591,7 @@
 +.blok.link
 +.bloom.dainely.com
 +.bloomsend.com
++.bloomsfair.com
 +.blrag.georgiemane.com
 +.blrhel.veronicabeard.com
 +.bls.aarongolub.com
@@ -11811,6 +11816,7 @@
 +.boelsl.lastijerasmagicas.com
 +.boewzj.meiji-jisho.com
 +.bogcig.blockofgear.com
++.bogusreality.com
 +.bohee.med-gesund.de
 +.boil.toshibavarmepumper.no
 +.boiledegglabs.com
@@ -11873,6 +11879,7 @@
 +.boost.govertical.ch
 +.boost.klientboost.com
 +.boostbehavior.com
++.boosterfunnel.com
 +.boqjm.wyndhamhotels.com
 +.boqufs.2nn.jp
 +.borckt.abarth.it
@@ -13619,6 +13626,7 @@
 +.cattlecommittee.com
 +.cauldronfest.com
 +.causecherry.com
++.causeguru.com
 +.cautiouscherries.com
 +.cautiouscrate.com
 +.cautiouscredit.com
@@ -13804,7 +13812,6 @@
 +.cdn.defractal.com
 +.cdn.deviceinf.com
 +.cdn.dfsdk.com
-+.cdn.diginetica.net
 +.cdn.dminorschool.com
 +.cdn.dsspn.com
 +.cdn.dulceauroraa.com
@@ -14075,7 +14082,6 @@
 +.cenpsn.creatework.jp
 +.census-app.scorecardresearch.com
 +.center.io
-+.centinelanalytica.com
 +.centipede.davimug.com
 +.central.pontebacan.pe
 +.central.vanypets.com
@@ -15079,6 +15085,7 @@
 +.cognitivlabs.com
 +.cogxmr.travelplanet.pl
 +.cohbjtqd.parfium.bg
++.cohesivemind.com
 +.cohfp.chairish.com
 +.cohorts.boardenhance.com
 +.coikujte.g-heat.com
@@ -15444,6 +15451,7 @@
 +.collector.power.dk
 +.collector.power.fi
 +.collector.prod.expedia.com
++.collector.pulse-internal-pre.schibsted.io
 +.collector.quizzop.com
 +.collector.reelevant.com
 +.collector.retailcrm.pro
@@ -15587,6 +15595,7 @@
 +.community.fusesource.com
 +.community.onofficeom.com
 +.community.rottne.com
++.commzen.com
 +.company-target.com
 +.comparereaction.com
 +.compass.createinspireteach.com
@@ -24551,6 +24560,7 @@
 +.dc.reiseversicherung.de
 +.dc.repsol.com
 +.dc.repsol.es
++.dc.schibsted.io
 +.dc.stenaline.co.uk
 +.dc.stenaline.com
 +.dc.stenaline.cz
@@ -25496,6 +25506,7 @@
 +.discovery.newspic.kr
 +.discreetfield.com
 +.discreetquarter.com
++.discusfishinfo.com
 +.dismas.novusordowatch.org
 +.disney.net.mydays.de
 +.dispatcher.upmc.uc.cn
@@ -25761,6 +25772,7 @@
 +.dog.streameon.com
 +.dogcollarfavourbluff.com
 +.doggy.digitalninjas.com
++.doghunter.net
 +.dogo.intel.cn
 +.dogo.intel.co.jp
 +.dogo.intel.co.kr
@@ -26774,6 +26786,7 @@
 +.e.gettyimages.nl
 +.e.gettyimages.pt
 +.e.heimat.style
++.e.higgsfield.ai
 +.e.homeenergyatlas.com
 +.e.houses-for-sale.co.il
 +.e.incomestories.org
@@ -27645,6 +27658,7 @@
 +.education.greatbatch.com
 +.education.leads360.com
 +.education.velocify.com
++.educationbyte.com
 +.educationcar.com
 +.eduynp.fcl-hid.com
 +.edvaor.estro.ua
@@ -29855,6 +29869,7 @@
 +.exhibit.ubmamevents.com
 +.exhibition.edm.globalsources.com
 +.exhibitsneeze.com
++.existholistic.com
 +.exitbee.com
 +.exitblocked.com
 +.exitmonitor.com
@@ -30726,6 +30741,7 @@
 +.finance.siemens-info.com
 +.finance.stockwire.de
 +.financefear.com
++.financepunch.com
 +.financialeducation-info.uchicago.edu
 +.financialservices.nada.org
 +.financialservices.teranet.ca
@@ -31000,6 +31016,7 @@
 +.five.zesminakter.com
 +.five.zunezbd.com
 +.fivebigbooms.cashed.gg
++.fivebits.net
 +.fiveplusthree.com
 +.fivesidedsquare.com
 +.fivlr.goodsolutions.tech
@@ -31073,6 +31090,7 @@
 +.flacasp0.tranquilpinnacle.com
 +.flag.lab.amplitude.com
 +.flagcounter.com
++.flagsflyforever.com
 +.flakyfeast.com
 +.flameuncle.com
 +.flamingo.abihome.de
@@ -32363,6 +32381,7 @@
 +.g.zecplus.de
 +.g10498469755.co
 +.g1be.swisslife-direct.fr
++.g4blin.ru
 +.g5hvff5.chatwerk.de
 +.g650.delcotimes.com
 +.g986.themorningsun.com
@@ -58425,6 +58444,7 @@
 +.matomo.21stcenturyskills.eu
 +.matomo.22kf.com
 +.matomo.3dpcs.eu
++.matomo.5element.by
 +.matomo.5sinnekaffee.de
 +.matomo.77bombaystreet.de
 +.matomo.7creative.eu
@@ -73249,6 +73269,7 @@
 +.px.dynamicyield.com
 +.px.gfycat.com
 +.px.mountain.com
++.px.srvcs.tumblr.com
 +.px.staticfiles.at
 +.px.ucweb.com
 +.px.wpk.quark.cn
@@ -75353,6 +75374,7 @@
 +.rmcje.remedymeds.com
 +.rmdvca.belvilla.de
 +.rmdwf.franciskurkdjian.com
++.rmetrics.ru
 +.rmfah.guudies.co
 +.rmffg.tadibrothers.com
 +.rmguf.joesjeans.com
@@ -92286,6 +92308,7 @@
 +.snalytics.allyz.com
 +.snalytics.travel.allianz.com.au
 +.snalytics.travelinsurance.ca
++.snap.licdn.com
 +.snap.vintagephotolab.com
 +.snapcapi.yallatoys.com
 +.snappyreport.com
@@ -93309,6 +93332,7 @@
 +.sqforo.darienzocollezioni.it
 +.sqgvl.naoskingdom.com
 +.sqhlta.rockdenim.no
++.sqm.telemetry.microsoft.com
 +.sqmazf.workamajig.com
 +.sqmtbdof.cocunat.com
 +.sqolwzbx.almainvest.bg
@@ -116191,6 +116215,7 @@
 +.tepshared.tep.test.ajo.adobe.com
 +.tepwxt.bonescoffee.com
 +.teqeft.allegromedical.com
++.ter-jrnl-na.vidaahub.com
 +.terabytemedia.com
 +.teraes.hgreg.com
 +.teralog.techhub.co.kr
@@ -120033,6 +120058,7 @@
 +.tracker-api.my.com
 +.tracker-beam.aktuality.sk
 +.tracker-dot-optimeeze.appspot.com
++.tracker-ec-force.com
 +.tracker-proxy.getmimo.com
 +.tracker-rec.smart-bdash.com
 +.tracker-v4.gamedock.io
@@ -120195,6 +120221,7 @@
 +.tracking-service.glority.com
 +.tracking-sst.clicksafety.com
 +.tracking-uat.veritas.com
++.tracking-vss.vidaahub.com
 +.tracking-widget.fillr.com
 +.tracking-www.yourtourguidetours.com
 +.tracking.1updigitalmarketing.com
