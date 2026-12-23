@@ -148,7 +148,6 @@
 .1001moviesgenerator.com
 .100500-lordfilme.ru
 .100520.com
-.100soccerstreams.com
 .100zhaocili.vip
 .101-dalmatiansd-lordfilm.ru
 .101-dalmatiansi-lordfilm.ru
@@ -478,6 +477,7 @@
 .123movies.vision
 .123movies.voto
 .123movies.wales
+.123movies.wang
 .123movies.watch
 .123movies.website
 .123movies.win
@@ -584,6 +584,7 @@
 .123movies4u.art
 .123movies4u.bid
 .123movies4u.bond
+.123movies4u.buzz
 .123movies4u.casa
 .123movies4u.cc
 .123movies4u.cfd
@@ -781,9 +782,11 @@
 .123moviesforyou.me
 .123moviesfox.cc
 .123moviesfox.pro
+.123moviesfox.site
 .123moviesfox.us
 .123moviesfox.xyz
 .123moviesfr.com
+.123moviesfre.com
 .123moviesfre.icu
 .123moviesfre.net
 .123moviesfree-is.com
@@ -940,12 +943,14 @@
 .123moviesgo.lol
 .123moviesgo.me
 .123moviesgo.mom
+.123moviesgo.nl
 .123moviesgo.one
 .123moviesgo.org
 .123moviesgo.pro
 .123moviesgo.pw
 .123moviesgo.run
 .123moviesgo.show
+.123moviesgo.site
 .123moviesgo.skin
 .123moviesgo.store
 .123moviesgo.su
@@ -981,6 +986,7 @@
 .123movieshd.buzz
 .123movieshd.casa
 .123movieshd.cc
+.123movieshd.cfd
 .123movieshd.click
 .123movieshd.club
 .123movieshd.co.uk
@@ -1182,6 +1188,7 @@
 .123movieso.xyz
 .123moviesof.com
 .123moviesofficial.in
+.123moviesofficial.org
 .123moviesofficial.site
 .123moviesofficialsite.cam
 .123moviesofficialsite.sbs
@@ -1641,7 +1648,6 @@
 .1kinox.ink
 .1l1l.to
 .1lordfilm.lol
-.1lordfilm5.lol
 .1lordfilms.top
 .1maindomain-lordfilm.org
 .1megakino.com
@@ -1995,7 +2001,6 @@
 .3ds.hacks.guide
 .3dsdb.com
 .3dsiso.com
-.3dsroms.org
 .3esk.onl
 .3film-lordfilm.ru
 .3isk.biz
@@ -2059,7 +2064,6 @@
 .4khdhub.click
 .4khdhub.link
 .4khdhub.one
-.4kiptv.vip
 .4kvod.tv
 .4lordfilm.lat
 .4lordfilm.lol
@@ -2158,6 +2162,7 @@
 .5movierulz.doctor
 .5movierulz.domains
 .5movierulz.download
+.5movierulz.equipment
 .5movierulz.events
 .5movierulz.fast
 .5movierulz.finance
@@ -2403,7 +2408,6 @@
 .7track.org
 .7ur.ru
 .7vegamovies.in
-.7xtream.com
 .8-lordfilmy.ru
 .8-milya-smotret-lordfilm.ru
 .87av.com
@@ -2610,6 +2614,7 @@
 .about-time-lordfilms.homes
 .about-time-lordfilms.ru
 .above-below-lordfilm.top
+.above-the-below-lordfilm.cam
 .above-the-below-lordfilm.top
 .abrokegamer.com
 .absoliutnoie-zlo-lordfilm.ru
@@ -2827,6 +2832,7 @@
 .aida-lordfilm.my
 .aida-lordfilm.net
 .aida-lordfilm.ru
+.aida-lordfilmend.lat
 .aida-lordfilmser.club
 .aida-lordfilmser.lat
 .aida-lordfilmser.net
@@ -3013,7 +3019,6 @@
 .alligators-lordfilm.ru
 .allin1.cx
 .allinonedownloadzz.site
-.allinonestream.com
 .allkey.org
 .alllordfilm.cfd
 .alllordfilm100.beauty
@@ -3093,7 +3098,6 @@
 .altadefinizione-01.study
 .altadefinizione-01.surf
 .altadefinizione-01.tech
-.altadefinizione-film.one
 .altadefinizione-gratis.click
 .altadefinizione-gratis.sbs
 .altadefinizione-hd.best
@@ -3109,11 +3113,13 @@
 .altadefinizione.beer
 .altadefinizione.bet
 .altadefinizione.cam
+.altadefinizione.channel
 .altadefinizione.club
 .altadefinizione.co
 .altadefinizione.courses
 .altadefinizione.cx
 .altadefinizione.de
+.altadefinizione.exchange
 .altadefinizione.fast
 .altadefinizione.florist
 .altadefinizione.food
@@ -3185,7 +3191,6 @@
 .altadefinizionegratis.cafe
 .altadefinizionegratis.casa
 .altadefinizionegratis.cc
-.altadefinizionegratis.cfd
 .altadefinizionegratis.city
 .altadefinizionegratis.cloud
 .altadefinizionegratis.club
@@ -3262,6 +3267,7 @@
 .altadefinizionew.courses
 .altadefinizionew.cyou
 .altadefinizionew.forum
+.altadefinizionew.garden
 .altadefinizionew.hair
 .altadefinizionew.homes
 .altadefinizionew.lat
@@ -3290,6 +3296,7 @@
 .altadefinizionex.com
 .altadefinizionex.company
 .altadefinizionex.courses
+.altadefinizionex.deals
 .altadefinizionex.diy
 .altadefinizionex.fit
 .altadefinizionex.forum
@@ -3475,6 +3482,7 @@
 .ammazonn-lordfilms.ru
 .among-us-lordfilm.ru
 .amour-lordfilm.ru
+.amourtes-lordfilm.online
 .amovierulz.com
 .amphibia-multserial-lordfilm.ru
 .amplifiersanime.xyz
@@ -3804,6 +3812,7 @@
 .animegod.org
 .animegojoo.com
 .animegojos.com
+.animegoo-lordfilm.online
 .animegrasp.xyz
 .animegreen.xyz
 .animegrown.xyz
@@ -4045,7 +4054,7 @@
 .annas-archive.gs
 .annas-archive.icu
 .annas-archive.kim
-.annas-archive.li
+.annas-archive.online
 .annas-archive.pk
 .annas-archive.pl
 .annas-archive.pm
@@ -4595,7 +4604,6 @@
 .avegamovies.com
 .avegamovies.icu
 .avegamovies.in
-.avegamovies.live
 .avegamovies.nl
 .avegers-lordfilm.ru
 .avengers-doomsday-lordfilm.top
@@ -4619,6 +4627,7 @@
 .avstrallia-lordfilm.ru
 .avsttrallia-lordfilm.ru
 .avsttralliia-lordfilm.ru
+.avutar-legenda-ob-aange-lordfilm.online
 .avutarr-lordfilms.ru
 .avuttar-lordfilm.ru
 .avvatar-lordfilms.ru
@@ -4733,6 +4742,7 @@
 .backrooms-lordfilm.top
 .baconanime.xyz
 .bad-boys-lordfilm.com
+.bad-day-lordfilm.cam
 .bad-day-lordfilm.sbs
 .bad-day-lordfilm.top
 .bad-moms-lordfilm.sbs
@@ -5230,7 +5240,6 @@
 .bestsolaris.com
 .bestsportstreaming.com
 .beststreaming.live
-.besttracker.cz
 .bestwish.lol
 .betganimet.com
 .bethoven-lordfilm.cam
@@ -5367,7 +5376,6 @@
 .bingezove.com
 .bingoanime.xyz
 .bingoportal.da.ru
-.bingr.one
 .binimoynet.com
 .binnews.in
 .binnews.me
@@ -5431,6 +5439,7 @@
 .bitspyder.net
 .bitstreams.live
 .bittorrent-tracker.e-n-c-r-y-p-t.net
+.bittorrent.am
 .bittorrent.com
 .bittorrent.frozen-layer.net
 .bittorrent.shinsen-subs.org
@@ -5836,8 +5845,10 @@
 .bollyflix2.buzz
 .bollyflix2.lat
 .bollyflix3.asia
+.bollyflix4-in.asia
 .bollyflix4.asia
 .bollyflix4.com
+.bollyflix4.site
 .bollyflix5.asia
 .bollyflix5.com
 .bollyflix6.asia
@@ -5855,6 +5866,7 @@
 .bollyflixhd.xyz
 .bollyflixi.com
 .bollyflixin.xyz
+.bollyflixmeme.asia
 .bollyflixmeme.com
 .bollyflixmeme.net
 .bollyflixmeme.org
@@ -5868,8 +5880,10 @@
 .bollyflixs.online
 .bollyflixs.store
 .bollyflixtv.cyou
+.bollyflixup.com
 .bollyflixvip.com
 .bollyflixx.help
+.bollyflixx.live
 .bollyflixxs.online
 .bollyflixz.online
 .bollyfr.com
@@ -6139,6 +6153,7 @@
 .bred-pitt-lordfilme.ru
 .bredli-kuper-lordfilm.ru
 .bredli-kuper-lordfilme.ru
+.breeder-lordfilm.top
 .breedsoft.com
 .brem-stoker-lordfilme.ru
 .bremenskie-muzykanty-film-lordfilm.ru
@@ -6324,7 +6339,6 @@
 .btorrent.xyz
 .btracker.top
 .btsay.org
-.btscene.com
 .btscene.eu
 .btsearch.love
 .btshoufa.net
@@ -6400,6 +6414,7 @@
 .bumer-smotret-lordfilm2.ru
 .bundesliga-streams.net
 .bungou-stray-dogsu-lordfilm.ru
+.bunker-lordfilm.cam
 .bunker-lordfilm.hair
 .bunker-lordfilm.rest
 .bunker-lordfilm.top
@@ -6420,6 +6435,7 @@
 .burningseries.ac
 .burningseries.beer
 .burningseries.biz
+.burningseries.click
 .burningseries.co
 .burningseries.cx
 .burningseries.domains
@@ -6637,6 +6653,7 @@
 .castradio.net
 .cat-a-cat.net
 .cat-in-the-hat-lordfilm.cam
+.cat-in-the-hat-lordfilm.top
 .cataz.net
 .cataz.to
 .catch-me-if-you-can-lordfilm.homes
@@ -6728,7 +6745,6 @@
 .cb01net.info
 .cb01net.lol
 .cb01net.one
-.cb01net.onl
 .cb01net.online
 .cb01net.pics
 .cb01net.sbs
@@ -7690,12 +7706,10 @@
 .cineby.cyou
 .cineby.day
 .cineby.dev
-.cineby.digital
 .cineby.eu.cc
 .cineby.fan
 .cineby.fans
 .cineby.fit
-.cineby.foo
 .cineby.free
 .cineby.fun
 .cineby.gd
@@ -8003,6 +8017,7 @@
 .classroomanime.xyz
 .clayface-lordfilm.cam
 .clayface-lordfilm.homes
+.clayface-lordfilm.top
 .clean-with-passion-for-now-lordfilm.cfd
 .clean-with-passion-for-now-lordfilm.cyou
 .clean-with-passion-for-now-lordfilm.shop
@@ -8054,7 +8069,6 @@
 .cmovies.mobi
 .cmovies.one
 .cmovies.sbs
-.cmovies.so
 .cmovies.space
 .cmovies.watch
 .cmovieshd-bz.art
@@ -8148,6 +8162,7 @@
 .coflix.gold
 .coflix.group
 .coflix.hair
+.coflix.help
 .coflix.homes
 .coflix.icu
 .coflix.info
@@ -8202,7 +8217,6 @@
 .coflixfr-vf.lol
 .coflixfr.stream
 .coflixhd.com
-.coflixhd.de
 .coflixtv.buzz
 .coflixtv.cam
 .coflixtv.cfd
@@ -8563,6 +8577,7 @@
 .crocovid.com
 .cronus.spaceports.com
 .croods-lordfilm.sbs
+.croods-lordfilm.top
 .croods-multfilm-lordfilm.ru
 .cross.moe
 .crotorrents.com
@@ -8978,6 +8993,7 @@
 .debrideurstreaming.com
 .debridmediamanager.com
 .debridr.com
+.debut-lordfilm.cam
 .debut-lordfilm.top
 .debuz.com
 .debyut-lordfilm.cam
@@ -9356,7 +9372,6 @@
 .die-vanderhures-lordfilm.ru
 .die-vanderhuresr-lordfilm.ru
 .die-vanderhuresu-lordfilm.ru
-.dietdinnerrecipes.com
 .difon-lordfilm.ru
 .digbazi.net
 .digbt.org
@@ -9775,6 +9790,7 @@
 .dizipal1833.com
 .dizipal1834.com
 .dizipal1835.com
+.dizipal1836.com
 .dizipal1936.com
 .dizipal195.icu
 .dizipal1p.vip
@@ -9923,6 +9939,7 @@
 .dizipal2330.com
 .dizipal2331.com
 .dizipal2332.com
+.dizipal2333.com
 .dizipal24.org
 .dizipal2400.com
 .dizipal2424.com
@@ -10223,6 +10240,7 @@
 .dizipalkingom.run
 .dizipalkingom.vip
 .dizipalkingsim.vip
+.dizipalkus.live
 .dizipall.cfd
 .dizipall.com
 .dizipall.live
@@ -10319,6 +10337,7 @@
 .dizipalorjinal30.com
 .dizipalorjinal31.com
 .dizipalorjinal32.com
+.dizipalorjinal33.com
 .dizipalorjinal4.com
 .dizipalorjinal5.com
 .dizipalorjinal6.com
@@ -10348,6 +10367,7 @@
 .dizipalsov.live
 .dizipalsov1.live
 .dizipalsov1.vip
+.dizipalsov2.live
 .dizipalss.com
 .dizipalsstr.click
 .dizipalstrm.live
@@ -10702,7 +10722,6 @@
 .domovenok-kuzya-film-lordfilms.ru
 .domzadomom.ru
 .don-diego-lordfilm.top
-.donaldlineelse.com
 .donevideo.com
 .donkey.asia
 .donkey.to
@@ -11513,6 +11532,7 @@
 .easycracks.net
 .easyitbd.com
 .easynews.com
+.ebenezer-lordfilm.cam
 .ebenezer-lordfilm.homes
 .ebiblioteca.org
 .ebigeyl-lordfilm.ru
@@ -11551,6 +11571,7 @@
 .edbrdl7pab.sbs
 .eddie4.nl
 .edels-stube.eu
+.edge-of-tomorrow-lordfilm.cam
 .edge-of-tomorrow-lordfilm.sbs
 .edgeemu.net
 .edgelessanime.xyz
@@ -11730,6 +11751,7 @@
 .elizabet-olsen-lordfilme.ru
 .elizium-ray-lordfilme.ru
 .elki-13-lordfilm.online
+.elki-13-lordfilm.ru
 .elkoora.live
 .ell-lordfilm.cfd
 .ellementarnoo-lordfilm.ru
@@ -11803,6 +11825,7 @@
 .en123movies.com
 .ena-i-sobaka-lordfilm.cfd
 .encanto-lordfilm-online.ru
+.encanto-lordfilm.cam
 .enchanted-lordfilm.top
 .enchantimals-lordfilme.ru
 .encodeking.com
@@ -11813,6 +11836,7 @@
 .endless-lordfilm4.ru
 .endless-lovee-lordfilm.ru
 .endless-loveu-lordfilm.ru
+.endofoakstreet-lordfilm.cam
 .energeticanime.xyz
 .energy-torrent.com
 .eneyida.tv
@@ -12099,6 +12123,7 @@
 .eurostreaming.website
 .eurostreaming.wiki
 .eurostreaming.ws
+.eurostreaming.xyz
 .eurostreaming.yachts
 .eurostreaming01.club
 .eurostreaming01.sbs
@@ -12745,7 +12770,6 @@
 .filmapik.cash
 .filmapik.cc
 .filmapik.co.in
-.filmapik.coupons
 .filmapik.courses
 .filmapik.dev
 .filmapik.digital
@@ -12882,6 +12906,7 @@
 .filmoflix9.baby
 .filmoflix9.lat
 .filmoflixapk.com
+.filmoflixe.cfd
 .filmoflixe.living
 .filmoflixe.lol
 .filmoflixe.one
@@ -12941,7 +12966,6 @@
 .filmoflixr.lol
 .filmoflixtv.cc
 .filmoflixtv.click
-.filmoflixtv.lol
 .filmoflixtv.org
 .filmoflixtv.quest
 .filmoflixtv.rest
@@ -13000,9 +13024,11 @@
 .filmsenzalimiti.fit
 .filmsenzalimiti.food
 .filmsenzalimiti.forum
+.filmsenzalimiti.help
 .filmsenzalimiti.info
 .filmsenzalimiti.io
 .filmsenzalimiti.it
+.filmsenzalimiti.me
 .filmsenzalimiti.mom
 .filmsenzalimiti.name
 .filmsenzalimiti.online
@@ -13035,7 +13061,6 @@
 .filmstreaming.al
 .filmstreaming.beer
 .filmstreaming.biz
-.filmstreaming.ca
 .filmstreaming.casa
 .filmstreaming.cc
 .filmstreaming.ch
@@ -13643,6 +13668,7 @@
 .fmovies-to.org
 .fmovies-to.pro
 .fmovies-to.sbs
+.fmovies-to.site
 .fmovies-to.tv
 .fmovies-to.us
 .fmovies-too.lol
@@ -13756,6 +13782,7 @@
 .fmovies09.com
 .fmovies1-to.com
 .fmovies1.com
+.fmovies1.lat
 .fmovies1.life
 .fmovies1.me
 .fmovies1.net
@@ -13792,7 +13819,6 @@
 .fmovies2.net
 .fmovies2.onl
 .fmovies2.online
-.fmovies2.pro
 .fmovies2.sbs
 .fmovies2.site
 .fmovies2.tv
@@ -13833,6 +13859,7 @@
 .fmovies3.lat
 .fmovies3.live
 .fmovies3.lol
+.fmovies3.one
 .fmovies3.online
 .fmovies3.pro
 .fmovies3.sbs
@@ -13923,6 +13950,7 @@
 .fmoviesfree.pro
 .fmoviesfree.vip
 .fmoviesfree4u.com
+.fmoviesfreehd.com
 .fmoviesfull.net
 .fmoviesfun.com
 .fmoviesfy.xyz
@@ -14169,6 +14197,7 @@
 .fmoviesz.bar
 .fmoviesz.beer
 .fmoviesz.biz
+.fmoviesz.boats
 .fmoviesz.buzz
 .fmoviesz.christmas
 .fmoviesz.gratis
@@ -14466,6 +14495,7 @@
 .freemovies123.live
 .freemovies123.mobi
 .freemovies123.online
+.freemovies123.org
 .freemovies123.pro
 .freemovies123.site
 .freemovies360.com
@@ -14515,6 +14545,7 @@
 .french-stream.ac
 .french-stream.al
 .french-stream.app
+.french-stream.art
 .french-stream.beer
 .french-stream.biz
 .french-stream.bz
@@ -14833,6 +14864,7 @@
 .fubbaar-lordfilm.ru
 .fubbarr-lordfilm.ru
 .fuckbitcoin.xyz
+.fuckfbi.me
 .fucktimkuik.org
 .fugitive-lordfilm.top
 .fuisaa.com
@@ -14986,7 +15018,6 @@
 .funsharing.net
 .funtik-lordfilm.ru
 .funtik-lordfilme.ru
-.funtimebd.com
 .funxd.pw
 .funxd.site
 .furiousnet.net
@@ -15129,7 +15160,6 @@
 .futemax.web.id
 .futemax.website
 .futemax.win
-.futemax.ws
 .futemax2.lat
 .futemax50.com
 .futemax80.shop
@@ -15162,6 +15192,7 @@
 .fzmovies.city
 .fzmovies.club
 .fzmovies.delivery
+.fzmovies.digital
 .fzmovies.fit
 .fzmovies.host
 .fzmovies.lat
@@ -15218,6 +15249,7 @@
 .galaxyaudiobook.com
 .galka-lordfilme.ru
 .galka-serial-lordfilm.ru
+.gallerist-lordfilm.cam
 .galtro.fr
 .gamato.info
 .game-2u.com
@@ -15362,6 +15394,7 @@
 .garri-potter-smotret-vse-chasti-lordfilm3.ru
 .garri-potter-smotret-vse-chasti-lordfilm4.ru
 .garri-potter-vse-chasti-smotret-online-lordfilm.ru
+.garri-potters-lordfilm.online
 .garri-uajld-lordfilm3.ru
 .garripotter-lordfilm.lat
 .garripotter-lordfilm.top
@@ -15560,6 +15593,7 @@
 .ghostsu-lordfilm.ru
 .ghostsz-lordfilm.ru
 .ghostw-lordfilm.ru
+.ghostwarez.link
 .ghostx-lordfilm.ru
 .giardiniblog.it
 .gid-online.ru
@@ -15742,7 +15776,6 @@
 .goal2.live
 .goall-lordfilm.ru
 .goalz.zip
-.goanimetric.com
 .goat-lordfilm.ru
 .goat-mechtai-po-krupnomu-lordfilm.cfd
 .goat-mechtaj-po-krupnomu-lordfilm.cfd
@@ -15954,7 +15987,6 @@
 .gomorrahz-lordfilm.ru
 .gomorraz-lordfilm.ru
 .gomovies-app.lol
-.gomovies-com.cfd
 .gomovies-free.xyz
 .gomovies-gg.cyou
 .gomovies-gomovies-gomovies-gomovies.online
@@ -16108,6 +16140,7 @@
 .gomovies24.watch
 .gomovies24.xyz
 .gomovies4.site
+.gomovies4free.com
 .gomovies4free.mom
 .gomovies4k.click
 .gomovies4k.org
@@ -16265,6 +16298,7 @@
 .gonka-smotret-lordfilm.ru
 .gonki-lordfilm.cyou
 .good-bad-ugly-lordfilm.homes
+.good-dinosaur-lordfilm.cam
 .good-doctor-lordfilm.ru
 .good-lordfilm-hd.lol
 .good-lordfilm.org
@@ -16494,7 +16528,6 @@
 .govoryashchiy-tom-multik-lordfilm.ru
 .goward-lawkraft-lordfilme.ru
 .gowarez.xyz
-.gowatchseries.ac
 .gowatchseries.co
 .gowori-da-lordfilme.ru
 .goworyashchaya-prizrakami-lordfilme.ru
@@ -16766,6 +16799,7 @@
 .guardaflix.today
 .guardaflix.watch
 .guardaflix.website
+.guardaflix.wiki
 .guardaflix.xin
 .guardaflixi.cfd
 .guardarefilm.casa
@@ -16870,6 +16904,7 @@
 .guardians-of-the-galaxysa-lordfilm.ru
 .guardians-of-the-galaxyv-lordfilm.ru
 .guardians-of-the-galaxyz-lordfilm.ru
+.guarding-stars-lordfilm.cam
 .guarding-stars-lordfilm.sbs
 .guarding-stars-lordfilm.top
 .guardoserie.blog
@@ -17005,6 +17040,7 @@
 .hannibal-lordfilme.ru
 .hannibalb-lordfilm.ru
 .hannibalc-lordfilm.ru
+.hannibale-lordfilm.online
 .hannibale-serial-lordfilm.ru
 .hannibale-seriall-lordfilm.ru
 .hannibalh-lordfilm.ru
@@ -17217,6 +17253,7 @@
 .hdfilmcehennemi.buzz
 .hdfilmcehennemi.cam
 .hdfilmcehennemi.cfd
+.hdfilmcehennemi.ch
 .hdfilmcehennemi.city
 .hdfilmcehennemi.click
 .hdfilmcehennemi.direct
@@ -17265,6 +17302,7 @@
 .hdfilmcehennemini.com
 .hdfilmcehennemini.nl
 .hdfilmcehennemiv1.com
+.hdfilmcehennemiv10.com
 .hdfilmcehennemiv2.com
 .hdfilmcehennemiv3.com
 .hdfilmcehennemiv4.com
@@ -17276,7 +17314,6 @@
 .hdfilmcenneti.org
 .hdfilmcix.site
 .hdfilmcom.online
-.hdfilmdelisi.net
 .hdfilmdelisi1.com
 .hdfilmdeposu.com
 .hdfilmdiyari.com
@@ -17333,6 +17370,7 @@
 .hdfilme.top
 .hdfilme.tube
 .hdfilme.tv
+.hdfilme.uno
 .hdfilme.website
 .hdfilme.win
 .hdfilme.xin
@@ -17750,6 +17788,7 @@
 .hdmovie55.xyz
 .hdmovie6.cn
 .hdmovie7.cn
+.hdmovie70.com
 .hdmovie8.online
 .hdmovie88.club
 .hdmovie88.lat
@@ -17832,6 +17871,7 @@
 .hdmoviehub.pro
 .hdmoviehub.quest
 .hdmoviehub.recipes
+.hdmoviehub.space
 .hdmoviehub.tours
 .hdmoviehub.trade
 .hdmoviehub.win
@@ -17964,6 +18004,7 @@
 .hdmovies4u.win
 .hdmovies4u5.com
 .hdmovies5.top
+.hdmovies50.homes
 .hdmovies50.ink
 .hdmovies50.pics
 .hdmovies99.net
@@ -18075,6 +18116,7 @@
 .hdmovieshunt.info
 .hdmoviesin.xyz
 .hdmoviesite.com
+.hdmovieskh.com
 .hdmoviesking.xyz
 .hdmovieslab.net
 .hdmovieslatest.com
@@ -18160,7 +18202,6 @@
 .hdmovietrailers.info
 .hdmovietv.com
 .hdmoviev.xyz
-.hdmovievault.com
 .hdmovieverse.in
 .hdmovieverse.site
 .hdmovieverse.space
@@ -18460,6 +18501,7 @@
 .himovies.run
 .himovies.site
 .himovies.sx
+.himovies.team
 .himovies.tech
 .himovies.to
 .himovies.tv
@@ -18667,7 +18709,6 @@
 .holodnye-berega-serial-lordfilm.ru
 .holood-lordfilm.ru
 .holoodnoe-serdce-lordfilm.ru
-.holop-3-lordfilm2026.ru
 .holop-3-lordfilme.ru
 .holop-film-lordfilm.ru
 .holop-films-lordfilm.ru
@@ -18846,6 +18887,7 @@
 .hronikie-narniie-lordfilm.ru
 .hronikie-narniiv-lordfilm.ru
 .hronikiy-narniis-lordfilm.ru
+.hroniky-narnii-lordfilms.online
 .hrustalnyy-serial-lordfilm.ru
 .hs-scene.to
 .hshop.erista.me
@@ -19123,6 +19165,7 @@
 .igravkalmara-lordfilm.ru
 .igravkalmara-lordfilmtv.club
 .igri-lordfilme.ru
+.igro-torrent.ru
 .igrovuha.org
 .igruhi.net
 .igruprestolov-lordfilme.ru
@@ -19272,6 +19315,7 @@
 .imya-lyubwi-lordfilme.ru
 .imya-semi-lordfilm.ru
 .imzdl.com
+.in-a-holidaze-lordfilm.top
 .in-night-serial-lordfilm.ru
 .in-the-grey-lordfilm.cam
 .in-the-grey-lordfilm.top
@@ -19575,6 +19619,7 @@
 .ironwhale7.pro
 .irrenhaus.dyndns.dk
 .iruma-lordfilm.ru
+.irwarez.com
 .irwarez.de
 .is-moego-oknae-lordfilm.ru
 .is-moego-oknah-lordfilm.ru
@@ -20329,6 +20374,7 @@
 .karamora-serial-lordfilm.ru
 .karanpc.com
 .karanttun-lordfilm.ru
+.karate-kid-lordfilm.online
 .karate-kid-lordfilms.homes
 .karate-kide-lordfilm.ru
 .karate-kidea-lordfilm.ru
@@ -20957,7 +21003,6 @@
 .kinox.bet
 .kinox.bike
 .kinox.business
-.kinox.buzz
 .kinox.by
 .kinox.camp
 .kinox.cards
@@ -21152,6 +21197,7 @@
 .klan-soprano-lordfilm3.ru
 .klara-and-the-sun-lordfilm.cam
 .klara-and-the-sun-lordfilm.homes
+.klara-and-the-sun-lordfilm.top
 .klass-prewoskhodstwa-lordfilme.ru
 .klass-smotret-lordfilm.ru
 .klass-ubiic-lordfilm.cfd
@@ -21159,6 +21205,7 @@
 .klass-ubiyts-lordfilme.ru
 .klassnuy-myuzikll-lordfilm.ru
 .klassnyy-myuzikll-lordfilm.ru
+.klaus-lordfilm.top
 .klaus-multik-lordfilm.ru
 .klaustrofobby-lordfilm.ru
 .klaustrofobij-lordfilm.ru
@@ -22109,6 +22156,7 @@
 .laroza1.lat
 .laroza1.lol
 .laroza1.mom
+.laroza1.monster
 .laroza1.online
 .laroza1.pics
 .laroza1.quest
@@ -22261,7 +22309,6 @@
 .leelo.ru
 .leet-tracker.moe
 .lefik-lordfilm.ru
-.lefttoplay.xyz
 .legally-blonde-lordfilm.sbs
 .legaltorrents.com
 .legavyj-lordfilm3.ru
@@ -22658,7 +22705,6 @@
 .lleggenda-o-korre-lordfilm.ru
 .lleprecon-lordfilm.ru
 .llordfilm.lol
-.llordfilm.online
 .llordfilm.ru
 .llordfilmhall22.lat
 .llordfilmru.top
@@ -22715,6 +22761,7 @@
 .lookmovie-to.cyou
 .lookmovie-to.digital
 .lookmovie-to.homes
+.lookmovie-to.lat
 .lookmovie-to.lol
 .lookmovie-to.mom
 .lookmovie-to.sbs
@@ -22919,6 +22966,7 @@
 .lookmovies.shop
 .lookmovies.site
 .lookmovies.space
+.lookmovies.store
 .lookmovies.today
 .lookmovies.website
 .lookmovies.wiki
@@ -23097,6 +23145,7 @@
 .lordfilm-77tv.lat
 .lordfilm-7q26.icu
 .lordfilm-82.online
+.lordfilm-88py.top
 .lordfilm-8w26.lat
 .lordfilm-90x.icu
 .lordfilm-917pu.icu
@@ -23142,6 +23191,7 @@
 .lordfilm-bald.lat
 .lordfilm-bald.ru
 .lordfilm-bald1.lat
+.lordfilm-bata.ru
 .lordfilm-bb.lol
 .lordfilm-bb.top
 .lordfilm-besplatno.com
@@ -23151,6 +23201,7 @@
 .lordfilm-best.ru
 .lordfilm-best.top
 .lordfilm-big.biz
+.lordfilm-black.media
 .lordfilm-black3.com
 .lordfilm-blx2.icu
 .lordfilm-bn5.ru
@@ -23255,6 +23306,7 @@
 .lordfilm-films.lat
 .lordfilm-films.ru
 .lordfilm-filmso.ru
+.lordfilm-filmss.ru
 .lordfilm-filmy-2026.lol
 .lordfilm-filmy.lat
 .lordfilm-filmz.lat
@@ -23293,6 +23345,7 @@
 .lordfilm-gospozha-fazilet.club
 .lordfilm-gossip-girl.ru
 .lordfilm-gran.top
+.lordfilm-green.digital
 .lordfilm-green.lat
 .lordfilm-greys-anatomy.ru
 .lordfilm-griffin.ru
@@ -23435,6 +23488,7 @@
 .lordfilm-kinozal.rest
 .lordfilm-kinozal1.buzz
 .lordfilm-kinozal1.rest
+.lordfilm-kinu.ru
 .lordfilm-kion-smotrim.sbs
 .lordfilm-kk.top
 .lordfilm-klinika.club
@@ -23460,6 +23514,7 @@
 .lordfilm-lf1w2.icu
 .lordfilm-lf26.click
 .lordfilm-lib.com
+.lordfilm-liive.top
 .lordfilm-linkoln-dlya-advokata.club
 .lordfilm-lit.lat
 .lordfilm-llp.link
@@ -23665,6 +23720,7 @@
 .lordfilm-rasskaz-slujanki.top
 .lordfilm-rasskaz-slyjanki.top
 .lordfilm-rasskaz-slyzhanki.top
+.lordfilm-realm.top
 .lordfilm-red.lat
 .lordfilm-red1.lat
 .lordfilm-reg.info
@@ -24053,11 +24109,8 @@
 .lordfilm001hd.lat
 .lordfilm008.top
 .lordfilm01.digital
-.lordfilm011.sbs
 .lordfilm01w.lol
 .lordfilm02.top
-.lordfilm021.lat
-.lordfilm036.lat
 .lordfilm039.lol
 .lordfilm03p.live
 .lordfilm0520.icu
@@ -24122,19 +24175,20 @@
 .lordfilm11.help
 .lordfilm11.pro
 .lordfilm111.lol
-.lordfilm111.sbs
 .lordfilm111xl.lol
 .lordfilm113xl.lol
 .lordfilm11ru.top
 .lordfilm11x.lol
 .lordfilm12.com
 .lordfilm12.cyou
+.lordfilm12.digital
 .lordfilm12.help
 .lordfilm12.pro
 .lordfilm12.vip
 .lordfilm12626.top
 .lordfilm129.icu
 .lordfilm12v.lat
+.lordfilm13.digital
 .lordfilm13.help
 .lordfilm13.pro
 .lordfilm132.ru
@@ -24152,7 +24206,6 @@
 .lordfilm143.lat
 .lordfilm145d.lat
 .lordfilm145s.lol
-.lordfilm147.lat
 .lordfilm149.lol
 .lordfilm14d.lol
 .lordfilm14y.lol
@@ -24170,7 +24223,6 @@
 .lordfilm175z.lol
 .lordfilm184.lol
 .lordfilm189.biz
-.lordfilm189.lat
 .lordfilm18l.lol
 .lordfilm18s.lat
 .lordfilm18u.lol
@@ -24199,6 +24251,7 @@
 .lordfilm1o7.lat
 .lordfilm1oy.lol
 .lordfilm1rp.lol
+.lordfilm1s.ru
 .lordfilm1trek.icu
 .lordfilm1w26.icu
 .lordfilm1xg.lol
@@ -24324,7 +24377,6 @@
 .lordfilm22o.live
 .lordfilm23.help
 .lordfilm231.lol
-.lordfilm234.sbs
 .lordfilm234x.lol
 .lordfilm23xs.lat
 .lordfilm24-ru.top
@@ -24394,6 +24446,7 @@
 .lordfilm26-kino52.lat
 .lordfilm26-kino53.lat
 .lordfilm26-kino54.lat
+.lordfilm26-kino55.lat
 .lordfilm26-kino7.lat
 .lordfilm26-kino8.lat
 .lordfilm26-kino9.lat
@@ -24443,7 +24496,6 @@
 .lordfilm2d.lol
 .lordfilm2drip.icu
 .lordfilm2f7hy.icu
-.lordfilm2g.sbs
 .lordfilm2grid.icu
 .lordfilm2h7.lat
 .lordfilm2hy.lol
@@ -24464,6 +24516,7 @@
 .lordfilm2wy.lol
 .lordfilm2xd.lol
 .lordfilm2xj.lat
+.lordfilm2y.ru
 .lordfilm2zj.lol
 .lordfilm3.art
 .lordfilm3.buzz
@@ -24492,13 +24545,11 @@
 .lordfilm35.lol
 .lordfilm35d.lol
 .lordfilm36.help
-.lordfilm36.lol
 .lordfilm36.monster
 .lordfilm360.com
 .lordfilm36b.lol
 .lordfilm36g.lol
 .lordfilm37.help
-.lordfilm37.lol
 .lordfilm375.lol
 .lordfilm38.help
 .lordfilm383hd.lat
@@ -24535,7 +24586,6 @@
 .lordfilm42b.lol
 .lordfilm43.help
 .lordfilm432.ru
-.lordfilm433r.xyz
 .lordfilm44.help
 .lordfilm440.lol
 .lordfilm444.ru
@@ -24550,7 +24600,6 @@
 .lordfilm46.help
 .lordfilm46.life
 .lordfilm46.ru
-.lordfilm461.sbs
 .lordfilm47.life
 .lordfilm477.icu
 .lordfilm47j.lol
@@ -24570,23 +24619,18 @@
 .lordfilm4flux.icu
 .lordfilm4fp.lol
 .lordfilm4gk.vu
-.lordfilm4h.sbs
 .lordfilm4is.lat
 .lordfilm4jw.lat
 .lordfilm4k.online
-.lordfilm4k.sbs
 .lordfilm4ka.online
 .lordfilm4khd.mom
 .lordfilm4kwidth.lat
-.lordfilm4l.lol
 .lordfilm4m3.lol
 .lordfilm4m7qz.icu
 .lordfilm4oq.lol
 .lordfilm4qo.lol
 .lordfilm4qt.lol
-.lordfilm4r.lol
 .lordfilm4rpo.lol
-.lordfilm4w.lol
 .lordfilm4wf.lol
 .lordfilm4x7tw.icu
 .lordfilm4xd.icu
@@ -24613,14 +24657,11 @@
 .lordfilm53.ru
 .lordfilm53l.lol
 .lordfilm53v.lol
-.lordfilm542.sbs
-.lordfilm545.xyz
 .lordfilm54k.icu
 .lordfilm55.help
 .lordfilm55.skin
 .lordfilm55.top
 .lordfilm555.top
-.lordfilm555r.lat
 .lordfilm557.xyz
 .lordfilm55e.lol
 .lordfilm55kino.lat
@@ -24641,11 +24682,9 @@
 .lordfilm5o2.lol
 .lordfilm5qt.lol
 .lordfilm5qv.lat
-.lordfilm5r.lol
 .lordfilm5r3.lat
 .lordfilm5rush.icu
 .lordfilm5sl.lol
-.lordfilm5t.lat
 .lordfilm5t9wx.icu
 .lordfilm5u6.lol
 .lordfilm5uw.lat
@@ -24674,7 +24713,6 @@
 .lordfilm64v.lol
 .lordfilm65s.lat
 .lordfilm66.help
-.lordfilm66.lol
 .lordfilm66.online
 .lordfilm666.lol
 .lordfilm666.online
@@ -24683,9 +24721,7 @@
 .lordfilm67.help
 .lordfilm67.online
 .lordfilm671hd.lat
-.lordfilm675.lat
 .lordfilm675t.icu
-.lordfilm676.sbs
 .lordfilm679.lol
 .lordfilm68.help
 .lordfilm68.lol
@@ -24705,7 +24741,6 @@
 .lordfilm6gl.lol
 .lordfilm6jg.lol
 .lordfilm6n5.live
-.lordfilm6r.lol
 .lordfilm6r0.lol
 .lordfilm6t2.icu
 .lordfilm6v2nw.icu
@@ -24717,15 +24752,12 @@
 .lordfilm7.de
 .lordfilm7.digital
 .lordfilm7.top
-.lordfilm7.xn--6frz82g
 .lordfilm7.xyz
 .lordfilm70.online
 .lordfilm700.lol
 .lordfilm706sx.lol
 .lordfilm708sx.lol
-.lordfilm71.lol
 .lordfilm71.online
-.lordfilm713.lol
 .lordfilm71k.lat
 .lordfilm71y.lat
 .lordfilm72.help
@@ -24739,7 +24771,6 @@
 .lordfilm74z.lol
 .lordfilm757.top
 .lordfilm76.online
-.lordfilm76.sbs
 .lordfilm765hd.lat
 .lordfilm77.help
 .lordfilm77.lol
@@ -24751,11 +24782,9 @@
 .lordfilm777.lat
 .lordfilm777.live
 .lordfilm777.sbs
-.lordfilm777.xyz
 .lordfilm777ab.icu
 .lordfilm778.lat
 .lordfilm779.lat
-.lordfilm77n.lol
 .lordfilm78.help
 .lordfilm78.lol
 .lordfilm78.online
@@ -24804,7 +24833,6 @@
 .lordfilm7nova.icu
 .lordfilm7qc.lat
 .lordfilm7qp.lat
-.lordfilm7r.lat
 .lordfilm7sg.lol
 .lordfilm7tvru.top
 .lordfilm7up.biz
@@ -24822,7 +24850,6 @@
 .lordfilm800kh.lol
 .lordfilm808hd.vip
 .lordfilm80hd.lat
-.lordfilm81.lol
 .lordfilm81o.vu
 .lordfilm83d.lol
 .lordfilm84.help
@@ -24838,15 +24865,12 @@
 .lordfilm8dm.lol
 .lordfilm8fa.lol
 .lordfilm8flux.icu
-.lordfilm8h.lol
 .lordfilm8le.lol
-.lordfilm8m.lol
 .lordfilm8m4r9.icu
 .lordfilm8of.lol
 .lordfilm8re.lat
 .lordfilm8t.lat
 .lordfilm8tg.lol
-.lordfilm8v.lol
 .lordfilm8v2.lol
 .lordfilm8wave.icu
 .lordfilm8wy.lol
@@ -24873,15 +24897,19 @@
 .lordfilm942hg.lat
 .lordfilm943hg.lat
 .lordfilm944hg.lat
+.lordfilm945hg.lat
+.lordfilm946hg.lat
+.lordfilm947hg.lat
+.lordfilm948hg.lat
+.lordfilm949hg.lat
 .lordfilm956.lol
 .lordfilm95tv.top
+.lordfilm96.icu
 .lordfilm96.lat
 .lordfilm96g.lat
 .lordfilm96u.lat
 .lordfilm977.lol
 .lordfilm97b.lat
-.lordfilm97s.xyz
-.lordfilm989.lat
 .lordfilm98x.lol
 .lordfilm99.lol
 .lordfilm991.lol
@@ -24916,10 +24944,8 @@
 .lordfilm9ub.lat
 .lordfilm9v5ch.icu
 .lordfilm9volt.icu
-.lordfilm9w.lol
 .lordfilm9y34.lat
 .lordfilm9yl.lol
-.lordfilm9z.lol
 .lordfilma-com.lat
 .lordfilma-ru.lat
 .lordfilma-top.lat
@@ -25177,6 +25203,7 @@
 .lordfilmalc.life
 .lordfilmalf.vu
 .lordfilmali.lol
+.lordfilmalignment.lat
 .lordfilmalm.sbs
 .lordfilmalnw.vu
 .lordfilmalor.lol
@@ -25376,6 +25403,7 @@
 .lordfilmazt.lol
 .lordfilmaztq.lol
 .lordfilmazyz.lol
+.lordfilmb.media
 .lordfilmb0.lat
 .lordfilmb21.biz
 .lordfilmb3n4m.icu
@@ -25580,10 +25608,12 @@
 .lordfilmbkw.my
 .lordfilmbla.lol
 .lordfilmblady.icu
+.lordfilmblaze.biz
 .lordfilmblaze.blog
 .lordfilmblc.biz
 .lordfilmbldd.lol
 .lordfilmble.biz
+.lordfilmblend.cfd
 .lordfilmblesk.icu
 .lordfilmblf.biz
 .lordfilmblip.lol
@@ -25690,7 +25720,6 @@
 .lordfilmbridge.blog
 .lordfilmbridge1.click
 .lordfilmbright.lol
-.lordfilmbright.sbs
 .lordfilmbrilliance.cfd
 .lordfilmbrixa.icu
 .lordfilmbriz.icu
@@ -25733,7 +25762,6 @@
 .lordfilmbukva.top
 .lordfilmbul.lol
 .lordfilmbulbash.icu
-.lordfilmbulbs.lol
 .lordfilmbunl.lol
 .lordfilmbuq.my
 .lordfilmbuqor.icu
@@ -25973,6 +26001,7 @@
 .lordfilmcinema.icu
 .lordfilmcinema.lol
 .lordfilmcinema.top
+.lordfilmcinema.xyz
 .lordfilmcip.lol
 .lordfilmcipq.lat
 .lordfilmcircle.blog
@@ -26012,6 +26041,7 @@
 .lordfilmclaim.click
 .lordfilmclash.lol
 .lordfilmclasp.lol
+.lordfilmclasp.sbs
 .lordfilmclb.life
 .lordfilmclear.lol
 .lordfilmclgm.lol
@@ -26021,7 +26051,6 @@
 .lordfilmclk.lat
 .lordfilmclnt.lol
 .lordfilmclone.click
-.lordfilmclosure.cfd
 .lordfilmcloud.lol
 .lordfilmclr.sbs
 .lordfilmclto.lol
@@ -26066,8 +26095,6 @@
 .lordfilmconcert.cfd
 .lordfilmconclusion.lat
 .lordfilmconduit.top
-.lordfilmconfetti.sbs
-.lordfilmcooling.sbs
 .lordfilmcor.icu
 .lordfilmcor.life
 .lordfilmcoral.icu
@@ -26075,6 +26102,7 @@
 .lordfilmcore.lol
 .lordfilmcorridor.click
 .lordfilmcosy.lat
+.lordfilmcounter.lat
 .lordfilmcountless.cfd
 .lordfilmcove.lol
 .lordfilmcovk.lol
@@ -26328,7 +26356,6 @@
 .lordfilmdesign.run
 .lordfilmdestinies.sbs
 .lordfilmdetective.cfd
-.lordfilmdevotion.lol
 .lordfilmdew.biz
 .lordfilmdexo.icu
 .lordfilmdfe.lat
@@ -26606,6 +26633,7 @@
 .lordfilmduj.live
 .lordfilmdukz.biz
 .lordfilmdul.lol
+.lordfilmdull.sbs
 .lordfilmdum.life
 .lordfilmdunfi38.icu
 .lordfilmduo.one
@@ -26639,6 +26667,7 @@
 .lordfilmdwgl.lol
 .lordfilmdwm.lol
 .lordfilmdwo.life
+.lordfilmdwp.lol
 .lordfilmdwpu.life
 .lordfilmdwr.live
 .lordfilmdwr.lol
@@ -26717,6 +26746,7 @@
 .lordfilmeakr.lol
 .lordfilmeani.life
 .lordfilmearj.lat
+.lordfilmease.top
 .lordfilmeasy.lol
 .lordfilmeaty.lat
 .lordfilmeavq.lol
@@ -26753,6 +26783,7 @@
 .lordfilmedef.icu
 .lordfilmedfi.lol
 .lordfilmedfp.lol
+.lordfilmedge.sbs
 .lordfilmedh.icu
 .lordfilmedin.lol
 .lordfilmeditor.biz
@@ -26993,7 +27024,6 @@
 .lordfilmens.cfd
 .lordfilmens.lat
 .lordfilment.lat
-.lordfilmentropy.cfd
 .lordfilmentry.click
 .lordfilmenu.lat
 .lordfilmenufl.lol
@@ -27259,7 +27289,6 @@
 .lordfilmetd.biz
 .lordfilmetd.lat
 .lordfilmetdy.lol
-.lordfilmeternal.sbs
 .lordfilmetf.lat
 .lordfilmetg.lat
 .lordfilmethr.lol
@@ -27476,6 +27505,7 @@
 .lordfilmfal.lol
 .lordfilmfan.click
 .lordfilmfandom.click
+.lordfilmfandom.lol
 .lordfilmfans.lat
 .lordfilmfao.life
 .lordfilmfarfor.icu
@@ -27651,6 +27681,7 @@
 .lordfilmflf.lol
 .lordfilmflhc.lol
 .lordfilmflil.biz
+.lordfilmflit.sbs
 .lordfilmfll.lol
 .lordfilmflm.lat
 .lordfilmflm.life
@@ -27740,6 +27771,7 @@
 .lordfilmfqt.vu
 .lordfilmfqv.icu
 .lordfilmfr8.lol
+.lordfilmfrail.cfd
 .lordfilmframe.blog
 .lordfilmframe.icu
 .lordfilmfrb.life
@@ -27796,8 +27828,8 @@
 .lordfilmfukf.lat
 .lordfilmful.lol
 .lordfilmfull.pro
+.lordfilmfume.lol
 .lordfilmfuol.vu
-.lordfilmfusion.lol
 .lordfilmfut.lat
 .lordfilmfux.biz
 .lordfilmfuxng.lol
@@ -27948,6 +27980,7 @@
 .lordfilmgeaq.vu
 .lordfilmgear.lol
 .lordfilmged.lat
+.lordfilmgeek.sbs
 .lordfilmgeh.lat
 .lordfilmgehg.vu
 .lordfilmgela.icu
@@ -28335,7 +28368,6 @@
 .lordfilmhall9.lat
 .lordfilmhallway.sbs
 .lordfilmhammock.lol
-.lordfilmhanging.cfd
 .lordfilmhaq.vu
 .lordfilmharbor.lol
 .lordfilmharmony.blog
@@ -28447,7 +28479,6 @@
 .lordfilmhiap.lol
 .lordfilmhico.lol
 .lordfilmhid.lol
-.lordfilmhideaway.lol
 .lordfilmhiding.top
 .lordfilmhig.lol
 .lordfilmhigh.forum
@@ -28621,6 +28652,7 @@
 .lordfilmhub0.lat
 .lordfilmhuc.icu
 .lordfilmhue.live
+.lordfilmhuff.cfd
 .lordfilmhuh.lat
 .lordfilmhuhr.lol
 .lordfilmhui.lat
@@ -28710,6 +28742,7 @@
 .lordfilmi2.biz
 .lordfilmi2.ru
 .lordfilmi2026.biz
+.lordfilmi2026.lat
 .lordfilmi2026.lol
 .lordfilmi2k.lol
 .lordfilmi2o3a.icu
@@ -29374,10 +29407,8 @@
 .lordfilmimr.lol
 .lordfilmimtga.lol
 .lordfilmimva.biz
-.lordfilmimvuk.lol
 .lordfilmimz.life
 .lordfilmin2.lol
-.lordfilmincense.lol
 .lordfilmind.vu
 .lordfilmineep61.icu
 .lordfilminf43.icu
@@ -30074,7 +30105,6 @@
 .lordfilmkirax.icu
 .lordfilmkiss.ru
 .lordfilmkit.lol
-.lordfilmkitchen.cfd
 .lordfilmkite.cam
 .lordfilmkitu.lol
 .lordfilmkiu.shop
@@ -30600,7 +30630,6 @@
 .lordfilmloran.icu
 .lordfilmlord.lol
 .lordfilmlos.lol
-.lordfilmlosing.sbs
 .lordfilmlot.biz
 .lordfilmlotus.icu
 .lordfilmlou.lat
@@ -31123,6 +31152,7 @@
 .lordfilmmuq.biz
 .lordfilmmuqt.lol
 .lordfilmmuravey.icu
+.lordfilmmurm.cfd
 .lordfilmmustang.icu
 .lordfilmmusx.lat
 .lordfilmmutl.icu
@@ -31515,6 +31545,7 @@
 .lordfilmnuie.lol
 .lordfilmnuja.lol
 .lordfilmnukv.life
+.lordfilmnumb.top
 .lordfilmnumm.lol
 .lordfilmnun.lat
 .lordfilmnuq.life
@@ -31598,6 +31629,7 @@
 .lordfilmo3x.lol
 .lordfilmo7o.lol
 .lordfilmo91.lol
+.lordfilmoa.top
 .lordfilmoade.lol
 .lordfilmoaev.lat
 .lordfilmoafz.lol
@@ -31643,6 +31675,7 @@
 .lordfilmocvwl7.icu
 .lordfilmocw.lol
 .lordfilmocwq.lat
+.lordfilmod.top
 .lordfilmodh.ru
 .lordfilmodkb.life
 .lordfilmodl.life
@@ -31714,6 +31747,7 @@
 .lordfilmohqj.life
 .lordfilmoht.lat
 .lordfilmohx.lol
+.lordfilmoi.top
 .lordfilmoid.life
 .lordfilmoiel.lol
 .lordfilmoieo.lol
@@ -31770,6 +31804,7 @@
 .lordfilmolym.lol
 .lordfilmom9.lol
 .lordfilmome.lol
+.lordfilmomega.top
 .lordfilmomi.lat
 .lordfilmomia.life
 .lordfilmoml.lol
@@ -31803,6 +31838,7 @@
 .lordfilmonline.pics
 .lordfilmonline.top
 .lordfilmonline.xyz
+.lordfilmonline3tvs.lat
 .lordfilmonlinestv.lat
 .lordfilmonlinestvs.lat
 .lordfilmonlinetv.club
@@ -31823,6 +31859,7 @@
 .lordfilmoomikd64.icu
 .lordfilmoor.lol
 .lordfilmoouj.icu
+.lordfilmop.top
 .lordfilmopal.icu
 .lordfilmopbf.lol
 .lordfilmopc.biz
@@ -31906,6 +31943,7 @@
 .lordfilmotws.lat
 .lordfilmotx.live
 .lordfilmoty.lol
+.lordfilmou.top
 .lordfilmou3.lol
 .lordfilmouea.lol
 .lordfilmoulg.lol
@@ -32038,6 +32076,7 @@
 .lordfilmpat.lol
 .lordfilmpatchwork.top
 .lordfilmpath.blog
+.lordfilmpatterns.cfd
 .lordfilmpavo.icu
 .lordfilmpavq.lol
 .lordfilmpb4.lol
@@ -32089,6 +32128,7 @@
 .lordfilmped.lol
 .lordfilmpedds6.icu
 .lordfilmpedll44.icu
+.lordfilmpeer.lol
 .lordfilmpeh.life
 .lordfilmpekud.lol
 .lordfilmpem.life
@@ -32100,6 +32140,7 @@
 .lordfilmper.icu
 .lordfilmperched.lol
 .lordfilmpereplesk.icu
+.lordfilmperk.biz
 .lordfilmperkat.icu
 .lordfilmpersik.icu
 .lordfilmpervocvet.icu
@@ -32214,12 +32255,14 @@
 .lordfilmplhy.lol
 .lordfilmpli.life
 .lordfilmpli.live
+.lordfilmplink.top
 .lordfilmplj.live
 .lordfilmplj.my
 .lordfilmplm.lol
 .lordfilmplo.lol
 .lordfilmplok.icu
 .lordfilmplok.lat
+.lordfilmplop.sbs
 .lordfilmplot.click
 .lordfilmplotnik.top
 .lordfilmplr.biz
@@ -32378,7 +32421,6 @@
 .lordfilmproduct.sbs
 .lordfilmproekt.icu
 .lordfilmproem.top
-.lordfilmproject.cfd
 .lordfilmpromo.lol
 .lordfilmprorok.top
 .lordfilmproso.icu
@@ -32828,7 +32870,6 @@
 .lordfilmrab.monster
 .lordfilmrace.click
 .lordfilmradiance.lol
-.lordfilmraindrop.top
 .lordfilmrainstorm.top
 .lordfilmrak.lol
 .lordfilmraka.icu
@@ -33274,7 +33315,6 @@
 .lordfilmrzt.one
 .lordfilmrzur.lat
 .lordfilmrzw.lol
-.lordfilms-1.icu
 .lordfilms-2026.lat
 .lordfilms-2026.life
 .lordfilms-2026.pics
@@ -33514,6 +33554,7 @@
 .lordfilmsc.biz
 .lordfilmsc.watch
 .lordfilmsc.wiki
+.lordfilmscald.lat
 .lordfilmscay.lat
 .lordfilmscb.lat
 .lordfilmscc.live
@@ -33539,10 +33580,12 @@
 .lordfilmscore.sbs
 .lordfilmscp.lat
 .lordfilmscp.lol
+.lordfilmscrape.lat
 .lordfilmscreen.blog
 .lordfilmscribble.lol
 .lordfilmscript.cfd
 .lordfilmscroll.top
+.lordfilmscrub.lol
 .lordfilmscs.lat
 .lordfilmsct.lol
 .lordfilmsct.vu
@@ -33594,7 +33637,6 @@
 .lordfilmsearch.blog
 .lordfilmsecond.click
 .lordfilmsecr.lol
-.lordfilmsedation.sbs
 .lordfilmsedlo.top
 .lordfilmsedra.lat
 .lordfilmseek.blog
@@ -33727,6 +33769,7 @@
 .lordfilmshadow.click
 .lordfilmshadowy.sbs
 .lordfilmshalfey.top
+.lordfilmshard.lat
 .lordfilmsharp.sbs
 .lordfilmshatyor.icu
 .lordfilmshb.lat
@@ -33786,7 +33829,6 @@
 .lordfilmsiiy.lol
 .lordfilmsij.lat
 .lordfilmsilo.biz
-.lordfilmsilver.cfd
 .lordfilmsin.top
 .lordfilmsinica.icu
 .lordfilmsiow.live
@@ -34141,6 +34183,7 @@
 .lordfilmsting.cfd
 .lordfilmstio.lat
 .lordfilmstio.top
+.lordfilmstir.lol
 .lordfilmstj.lat
 .lordfilmstk.lat
 .lordfilmstl.lat
@@ -34164,8 +34207,10 @@
 .lordfilmstream1.click
 .lordfilmstrekoza.icu
 .lordfilmstrelec.top
+.lordfilmstrew.biz
 .lordfilmstrizh.top
 .lordfilmstrofa.icu
+.lordfilmstruggle.biz
 .lordfilmstruna.top
 .lordfilmstsg.lol
 .lordfilmstudio.click
@@ -34245,6 +34290,7 @@
 .lordfilmswc.life
 .lordfilmswd.lat
 .lordfilmswdw.lat
+.lordfilmsweep.cfd
 .lordfilmsweetness.lol
 .lordfilmswept.sbs
 .lordfilmswey.lat
@@ -34447,7 +34493,6 @@
 .lordfilmtelega.top
 .lordfilmtelescope.sbs
 .lordfilmtemporary.top
-.lordfilmtender.top
 .lordfilmtenl.lol
 .lordfilmtenn.icu
 .lordfilmtent.biz
@@ -34495,6 +34540,8 @@
 .lordfilmthrob.lol
 .lordfilmthrone.blog
 .lordfilmthrow.sbs
+.lordfilmthrum.cfd
+.lordfilmthud.biz
 .lordfilmthunder.blog
 .lordfilmthunder.click
 .lordfilmthyf.lol
@@ -34582,6 +34629,7 @@
 .lordfilmtone.blog
 .lordfilmtonx.lat
 .lordfilmtop-ru.lat
+.lordfilmtop.digital
 .lordfilmtopaz.icu
 .lordfilmtopc.mom
 .lordfilmtor.biz
@@ -34589,7 +34637,7 @@
 .lordfilmtorix.icu
 .lordfilmtos.lat
 .lordfilmtos.lol
-.lordfilmtourism.top
+.lordfilmtourism.cfd
 .lordfilmtov.lat
 .lordfilmtow.pro
 .lordfilmtoward.sbs
@@ -34798,6 +34846,7 @@
 .lordfilmuaxm.lat
 .lordfilmuay.biz
 .lordfilmuaye.lol
+.lordfilmub.top
 .lordfilmubc.icu
 .lordfilmubk.lat
 .lordfilmubkme.lol
@@ -34808,6 +34857,7 @@
 .lordfilmubu.lol
 .lordfilmubz.biz
 .lordfilmubzw.lol
+.lordfilmuc.top
 .lordfilmucdin.lol
 .lordfilmucho.lol
 .lordfilmuci.icu
@@ -34961,6 +35011,7 @@
 .lordfilmunlikely.lat
 .lordfilmunn.lol
 .lordfilmunnc.lol
+.lordfilmunnoticed.biz
 .lordfilmunogm.lol
 .lordfilmunqaa.online
 .lordfilmunqs.online
@@ -35067,6 +35118,7 @@
 .lordfilmuus.lat
 .lordfilmuuyn.lol
 .lordfilmuuz.biz
+.lordfilmuv.top
 .lordfilmuvb.biz
 .lordfilmuvbt.lol
 .lordfilmuvexa.icu
@@ -35094,6 +35146,7 @@
 .lordfilmuwwh.vu
 .lordfilmuwx.lat
 .lordfilmuwy.lol
+.lordfilmux.top
 .lordfilmuxa.lat
 .lordfilmuxed.lol
 .lordfilmuxm.life
@@ -35114,6 +35167,7 @@
 .lordfilmuyr.lol
 .lordfilmuyut.icu
 .lordfilmuyv.lat
+.lordfilmuz.top
 .lordfilmuzcz.lol
 .lordfilmuzda.top
 .lordfilmuzg.lol
@@ -35126,7 +35180,6 @@
 .lordfilmuzw.life
 .lordfilmv.com
 .lordfilmv.cyou
-.lordfilmv.mom
 .lordfilmv.net
 .lordfilmv0p.live
 .lordfilmv0z.live
@@ -35219,6 +35272,7 @@
 .lordfilmvei.icu
 .lordfilmvei.lol
 .lordfilmveid.vu
+.lordfilmveil.lat
 .lordfilmvej.lol
 .lordfilmvelox.icu
 .lordfilmvenus.lat
@@ -35427,7 +35481,6 @@
 .lordfilmvo2.lat
 .lordfilmvoa.lat
 .lordfilmvodopoy.top
-.lordfilmvoe.lat
 .lordfilmvoeh.lol
 .lordfilmvof.biz
 .lordfilmvohz.lol
@@ -35981,7 +36034,6 @@
 .lordfilmwov.lat
 .lordfilmwow.life
 .lordfilmwow.lol
-.lordfilmwow345.lat
 .lordfilmwow555.icu
 .lordfilmwowm.vu
 .lordfilmwoy.lat
@@ -36137,10 +36189,8 @@
 .lordfilmx12.pro
 .lordfilmx13.ink
 .lordfilmx14.ink
-.lordfilmx18.life
 .lordfilmx1c2z.icu
 .lordfilmx2.pro
-.lordfilmx20.life
 .lordfilmx27.lol
 .lordfilmx28.online
 .lordfilmx29.online
@@ -36149,7 +36199,6 @@
 .lordfilmx31.online
 .lordfilmx32.online
 .lordfilmx33.online
-.lordfilmx39.lat
 .lordfilmx4.pro
 .lordfilmx4k.top
 .lordfilmx4t.lol
@@ -36517,6 +36566,7 @@
 .lordfilmy0.net
 .lordfilmy1.net
 .lordfilmy2026.homes
+.lordfilmy2026.lat
 .lordfilmy2026.pics
 .lordfilmy23.online
 .lordfilmy2p8d.icu
@@ -37370,6 +37420,7 @@
 .losmoviess.lol
 .losmoviess.shop
 .losmoviestv.cfd
+.losmoviestv.click
 .losmoviestv.cyou
 .losmoviestv.fit
 .losmoviestv.lat
@@ -37397,6 +37448,7 @@
 .loulou.webrpg.info
 .loushao.net
 .lov2day.com
+.love-actually-lordfilm.cam
 .love-actually-lordfilm.homes
 .love-alarm-lordfilm.cfd
 .love-death-and-robots-lordfilm.ru
@@ -37486,6 +37538,7 @@
 .luciferu-lordfilm.ru
 .luciferu-lordfilm.top
 .luciiferr-lordfilm.ru
+.luck-lordfilm.top
 .luck-multik-lordfilm.ru
 .lucke.fenesisu.moe
 .luckinox.com
@@ -38554,6 +38607,8 @@
 .megakino31.com
 .megakino32.com
 .megakino32.forum
+.megakino32.help
+.megakino33.com
 .megakino4.com
 .megakino4.org
 .megakino4.to
@@ -39141,7 +39196,6 @@
 .mkvcage.ws
 .mkvcinema-offcial.cyou
 .mkvcinema.best
-.mkvcinema.bet
 .mkvcinema.casa
 .mkvcinema.co.in
 .mkvcinema.lol
@@ -39259,7 +39313,6 @@
 .mkvcinemass.onl
 .mkvcinemass.rest
 .mkvcinematv.cfd
-.mkvcinemaz.com
 .mkvdrama.org
 .mkvking.me
 .mlb24all.ir
@@ -39461,6 +39514,7 @@
 .monsiki-lordfilm3.ru
 .monsstr-lordfilms.ru
 .monsstter-lordfilm.ru
+.monsters-inc-lordfilm.cam
 .monsters-inc-lordfilm.homes
 .monsters-inc-multik-lordfilm.ru
 .monsters-lordfilms.ru
@@ -39588,6 +39642,7 @@
 .moskwa-cllezam-ne-verrit-lordfilm.ru
 .moskwa-cllezam-ne-vverit-lordfilm.ru
 .moskwa-slezam-lordfilme.ru
+.mosquito-bowl-lordfilm.cam
 .most-lordfilm3.ru
 .most-smotret-lordfilm2.ru
 .most-terabitiyu-lordfilme.ru
@@ -39680,7 +39735,6 @@
 .motchill1.net
 .motchill1.online
 .motchill1.top
-.motchill1.vip
 .motchill10.app
 .motchill10.com
 .motchill10.online
@@ -39798,7 +39852,6 @@
 .motchilld.now
 .motchilld.one
 .motchilld.top
-.motchilld.vip
 .motchillda.net
 .motchillday.org
 .motchillde.net
@@ -39875,7 +39928,6 @@
 .motchillhan.my
 .motchillhay.mobi
 .motchillhay.net
-.motchillhc.org
 .motchillhd.com
 .motchillhd.org
 .motchillhh.net
@@ -39927,6 +39979,7 @@
 .motchilliz.com
 .motchilliz.net
 .motchillizz.net
+.motchillj.lat
 .motchillj.mom
 .motchillj.net
 .motchillj.pro
@@ -39940,7 +39993,6 @@
 .motchillk.live
 .motchillk.lol
 .motchillk.media
-.motchillk.mom
 .motchillk.movie
 .motchillk.online
 .motchillk.org
@@ -40027,7 +40079,6 @@
 .motchillo.now
 .motchillo.one
 .motchillok.org
-.motchilloo.net
 .motchillov.org
 .motchilloz.org
 .motchillp.mom
@@ -40057,7 +40108,6 @@
 .motchills.xyz
 .motchillsa.com
 .motchillsb.org
-.motchillsc.mom
 .motchillsc.net
 .motchillsc.one
 .motchillsd.mom
@@ -40252,6 +40302,7 @@
 .motchillvv.vip
 .motchillvv.xyz
 .motchillvx.net
+.motchillvz.net
 .motchillw.asia
 .motchillw.blue
 .motchillw.com
@@ -40689,7 +40740,6 @@
 .movierulz2.co.in
 .movierulz20.com
 .movierulz2024.com
-.movierulz2025.download
 .movierulz2025download.com
 .movierulz23.icu
 .movierulz26.site
@@ -40808,6 +40858,7 @@
 .movierulzpro.com
 .movierulzps.online
 .movierulzpz.com
+.movierulzr.com
 .movierulzr.xyz
 .movierulzrs.com
 .movierulzs.blog
@@ -41060,6 +41111,7 @@
 .moviesmod.surf
 .moviesmod.team
 .moviesmod.today
+.moviesmod.top
 .moviesmod.vip
 .moviesmod.watch
 .moviesmod.wiki
@@ -41086,7 +41138,6 @@
 .moviesmodrealm.xyz
 .moviesmods.best
 .moviesmods.cyou
-.moviesmods.lat
 .moviesmods.net
 .moviesmods.one
 .moviesmods.org
@@ -41294,6 +41345,7 @@
 .mrdeni.com
 .mrgamingstreams.app
 .mrkmspico.com
+.mrrobot-lordfilm.online
 .mrrobot-lordfilme.ru
 .mrrobot-lordfilms.ru
 .mrtwig.net
@@ -41366,6 +41418,7 @@
 .multfilm-lordfilm.ru
 .multfilm-lordfilme.ru
 .multfilmes-lordfilm-online.ru
+.multfilmes-lordfilm.online
 .multfilmi-lordfilm.ru
 .multfilmy-america-2010h-lordfilm.cyou
 .multfilmy-europe-skazki-lordfilm.cyou
@@ -41515,6 +41568,7 @@
 .multicanaisbetbet.net
 .multicanaisbr.lat
 .multicanaisbrasil.com
+.multicanaisby.best
 .multicanaisfutebol.asia
 .multicanaisfutebol.biz
 .multicanaisfutebol.buzz
@@ -41559,6 +41613,7 @@
 .multicanaishd.cheap
 .multicanaishd.christmas
 .multicanaishd.church
+.multicanaishd.click
 .multicanaishd.co
 .multicanaishd.codes
 .multicanaishd.college
@@ -41671,6 +41726,7 @@
 .multicanaistv.rest
 .multicanaistv.show
 .multicanaistv.site
+.multicanaistv.skin
 .multicanaistv.space
 .multicanaistv.study
 .multicanaistv.tattoo
@@ -41693,6 +41749,8 @@
 .multimovie.org
 .multimovie.pro
 .multimovie.study
+.multimovieapk.com
+.multimovieapk.net
 .multimovieapk.org
 .multimovies-offcial.cyou
 .multimovies-official.lol
@@ -41941,6 +41999,7 @@
 .mycima.cx
 .mycima.date
 .mycima.deals
+.mycima.delivery
 .mycima.design
 .mycima.dev
 .mycima.direct
@@ -41988,6 +42047,7 @@
 .mycima.pet
 .mycima.pics
 .mycima.pink
+.mycima.pizza
 .mycima.plus
 .mycima.poker
 .mycima.press
@@ -42009,6 +42069,7 @@
 .mycima.stream
 .mycima.study
 .mycima.style
+.mycima.surf
 .mycima.tattoo
 .mycima.taxi
 .mycima.tech
@@ -42033,10 +42094,8 @@
 .mycima4.store
 .mycimaa.bond
 .mycimaa.com
-.mycimaa.hair
 .mycimaa.mom
 .mycimaa.monster
-.mycimaa.rest
 .mycimaa.sbs
 .mycimaa.top
 .mycimaa.tube
@@ -42050,6 +42109,7 @@
 .mycimalys.com
 .mycimanew.live
 .mycimanew.online
+.mycimanews.online
 .mycimas.live
 .mycimatron.com
 .mycimatv.online
@@ -42309,6 +42369,7 @@
 .myflixers.live
 .myflixers.ltd
 .myflixers.mom
+.myflixers.online
 .myflixers.org
 .myflixers.pro
 .myflixers.sbs
@@ -43036,6 +43097,7 @@
 .net-smotret-lordfilm.ru
 .net123movies.com
 .net123movies.xyz
+.net20.cc
 .net2025.cc
 .net27.cc
 .net3lix.com
@@ -43073,7 +43135,6 @@
 .netmirror.bar
 .netmirror.beauty
 .netmirror.beer
-.netmirror.bio
 .netmirror.biz
 .netmirror.bond
 .netmirror.buzz
@@ -43910,6 +43971,7 @@
 .oblasti-tmy-smotret-lordfilm.ru
 .oblivion-lordfilm.sbs
 .oblomki-lordfilme.ru
+.obmani-menia-lordfilm.online
 .obmani-mennia-lordfilm.ru
 .obmani-menya-lordfilm.rest
 .obmani-menya-lordfilm3.ru
@@ -43949,6 +44011,7 @@
 .obsessiia-lordfilm.cfd
 .obsessija-lordfilm2.cfd
 .obsessija-lordfilm3.cfd
+.obsession-lordfilm.cam
 .obsession-lordfilm.homes
 .obsession-lordfilm.ru
 .obsessiya-film-lordfilm.ru
@@ -43988,6 +44051,7 @@
 .ochen-priyatno-bog-lordfilm.cfd
 .ochen-priyatno-lordfilme.ru
 .ochen-skazochnye-dela-lordfilm.online
+.ochen-skazochnye-dela-lordfilm.ru
 .ochen-sstranye-dela-lordfilm.ru
 .ochen-straannie-dela-lordfilm.ru
 .ochen-straanniie-dela-lordfilm.ru
@@ -44185,6 +44249,7 @@
 .offiice-lordfilms.ru
 .offiis-lordfilm.ru
 .offis-lordfilms.ru
+.offlajn-lordfilm.com
 .offlayn-lordfilme.ru
 .offuce-lordfilms.ru
 .offuse-lordfilms.ru
@@ -44356,7 +44421,9 @@
 .ona-napisala-ubiystvo-serial-lordfilm.ru
 .ona-smotret-lordfilm.ru
 .onalrie.app
+.once-in-hollywood-lordfilm.cam
 .once-upon-a-time-in-hollywood-lordfilm.top
+.once-upon-a-time-lordfilms.online
 .once-upon-a-timeas-lordfilm.ru
 .once-upon-a-timel-lordfilm.ru
 .once-upon-a-timeo-lordfilm.ru
@@ -45091,6 +45158,7 @@
 .paper-houseq-lordfilm.ru
 .paper-houses-lordfilm.ru
 .paper-housey-lordfilm.ru
+.paper-tiger-lordfilm.cam
 .paper-tiger-lordfilm.sbs
 .paper-tiger-lordfilm.top
 .papflix.com
@@ -45764,6 +45832,7 @@
 .phact-lordfilm.cfd
 .phantombitz.com
 .phantomflix.net
+.phantomoftheopera-lordfilm.cam
 .phast-lordfilm.cfd
 .phast-lordfilm2.cfd
 .phast-lordfilm3.cfd
@@ -45855,7 +45924,6 @@
 .pirate-bays.net
 .pirate-proxy.cc
 .pirate-proxy.club
-.pirate-share.net
 .pirate.trade
 .pirateaccess.xyz
 .piratebay--proxy.com
@@ -45916,6 +45984,7 @@
 .piratebayproxy.pages.dev
 .piratebayproxy.rocks
 .piratebayrealty.com
+.piratebays.co
 .piratebays.me
 .piratebays.org
 .piratebays.wtf
@@ -45952,7 +46021,6 @@
 .pirates-caribbean-lordfilm.cam
 .pirates-forum.org
 .pirates-of-the-caribbean-lordfilm.me
-.pirates-of-the-caribbean-lordfilm.online
 .pirates-of-the-caribbean-lordfilm.ru
 .pirates-of-the-caribbean-lordfilm.sbs
 .pirates-of-the-caribbean-lordfilms.ru
@@ -45995,6 +46063,7 @@
 .pirlog.com
 .pirlotv.football
 .pirlotv.fr
+.pirlotvenhd.org
 .pirlotvhd.online
 .pirvox.net
 .pischeblok-lordfilme.ru
@@ -47152,6 +47221,7 @@
 .prostokvashino-lordfilm.com
 .prostokvashino-lordfilm.ru
 .prostokvasino-lordfilm.online
+.prostokvasino-lordfilm.ru
 .prostrancctvo-lordfilm.ru
 .prostrancttvo-lordfilms.ru
 .prostranstvo-lordfilm.lol
@@ -47172,6 +47242,7 @@
 .provider-iptv.com
 .provozhayuschaya-v-posledniiy-put-friren-lordfilm.ru
 .prowodnik-friren-lordfilme.ru
+.proxies-lordfilm.cam
 .proxifiedpiratebay.org
 .proxtpb.art
 .proxy-cool-n-forex-hot-list.cz.cc
@@ -48091,6 +48162,7 @@
 .rawkbawx.rocks
 .rawlayer.com
 .ray-gann-lordfilm.cfd
+.ray-gunn-lordfilm.cam
 .ray-gunn-lordfilm.sbs
 .ray-gunn-lordfilm.top
 .ray-lordfilm.fun
@@ -48191,6 +48263,7 @@
 .reanime.to
 .reanime.wtf
 .rebahin21movies.online
+.rebel-ridge-lordfilm.cam
 .rebeliptv.com
 .rebellyon.tv
 .rebenok-rosmaric-lordfilm.ru
@@ -48646,6 +48719,7 @@
 .rojadirectaenhd.net
 .rojadirectaenvivo.club
 .rojadirectaenvivo.com
+.rojadirectaenvivo.watch
 .rojadirectaenvivotv.me
 .rojadirectaes.org
 .rojadirectahd.online
@@ -48752,6 +48826,7 @@
 .royal-tenenbaums-lordfilm.top
 .royalbooter.de
 .rozhdenie-imperi-lordfilm.online
+.rozhdenie-imperi-lordfilm.ru
 .rozhdenie-imperii-lordfilm.shop
 .rozhdennyy-udachey-lordfilm.ru
 .rozhdestvo-s-merayey-keri-lordfilm.cfd
@@ -48843,7 +48918,6 @@
 .russkie-istoricheskie-voennye-lordfilm.cyou
 .russkie-kanikuly-lordfilme.ru
 .russkie-komedii-2020h-lordfilm.cyou
-.russkie-lordfilm24.lol
 .russkie-multserialy-semeinye-lordfilm.cyou
 .russkie-serialy-fantastika-lordfilm.cyou
 .russkie-serialy-melodramy-lordfilm.cyou
@@ -48907,7 +48981,6 @@
 .ryssallochka-lordfilms.ru
 .rythmikkiste.fun
 .rytsar-semi-korolevstv-lordfilm.cfd
-.rytsar-semi-korolevstv-lordfilm.online
 .rytsarsemi-korolewstw-lordfilm.ru
 .ryuanime.com
 .s-chego-nachinayetsya-rodina-lordfilm.ru
@@ -49000,6 +49073,7 @@
 .santa-barbara-smotret-lordfilm.ru
 .santa-barbara-smotret-lordfilm2.ru
 .santa-claus-lordfilm.sbs
+.santa-clause-lordfilm.cam
 .santa-clause-lordfilm.sbs
 .santa-klaus-lordfilm.cfd
 .santa123movies.xyz
@@ -49358,6 +49432,7 @@
 .sendspace.com
 .sensation.id-t.com
 .sense-and-sensibility-lordfilm.top
+.sense-sensibility-lordfilm.top
 .sentyabr-woda-lordfilme.ru
 .senyafedya-lordfilm.top
 .seowarez.shop
@@ -49399,7 +49474,6 @@
 .serialcoded.com
 .serialfan.com
 .serialflix.online
-.serialgo.tv
 .serialhd-lordfilm.lol
 .serialkeyguru.blogspot.in
 .serialkeysfree.org
@@ -49720,7 +49794,6 @@
 .sexfullmovies.sbs
 .sexgorod-lordfilme.ru
 .sexinsex.net
-.sexmovies123.com
 .sextorrent.net
 .sextorrent.to
 .sexualnaja-zhizn-ctudentok-lordfilm.ru
@@ -50091,6 +50164,7 @@
 .sicarioisu-lordfilm.ru
 .sicarios-lordfilm.ru
 .sickasswarez.xyz
+.sidelined-lordfilm.top
 .sidequestvr.com
 .sidestreamsports.com
 .sidewinderx.sytes.net
@@ -50114,6 +50188,7 @@
 .silent-hillas-lordfilm.ru
 .silent-hillsh-lordfilm.ru
 .silent-voice-lordfilm.ru
+.silent-voice-lordfilm.top
 .silenthill-lordfilms.homes
 .silenthill-lordfilms.ru
 .silentstress.wtf
@@ -50168,7 +50243,6 @@
 .sinema.cc
 .sinema.gg
 .sinema.la
-.sinema.lat
 .sineva-nebes-anime-lordfilm.ru
 .singe-lordfilm.ru
 .singeg-lordfilm.ru
@@ -50184,6 +50258,7 @@
 .sinister-lordfilm.top
 .sinister-lordfilme.ru
 .sinisterc-lordfilm.ru
+.sinisters-lordfilms.online
 .sinisterz-lordfilm.ru
 .sinistew-lordfilm.ru
 .siniy-traktor-lordfilm.com
@@ -50704,6 +50779,7 @@
 .snoydden-lordfilm.ru
 .snoydeen-lordfilm.ru
 .snsbd.net
+.sny-alisy-lordfilm.bio
 .sny-alisy-lordfilme.ru
 .soap-m.com
 .soap2day-1.co
@@ -50755,6 +50831,7 @@
 .soap2day-online.site
 .soap2day-pe.cyou
 .soap2day-pe.site
+.soap2day-pe.us
 .soap2day-soap2day-soap2day.online
 .soap2day-soap2day-soap2day.site
 .soap2day-soap2day.site
@@ -51025,6 +51102,7 @@
 .soap2dayhd.bond
 .soap2dayhd.buzz
 .soap2dayhd.casa
+.soap2dayhd.cfd
 .soap2dayhd.city
 .soap2dayhd.cloud
 .soap2dayhd.club
@@ -51610,6 +51688,7 @@
 .solarmovie21.xyz
 .solarmovie24.live
 .solarmovie25k.online
+.solarmovie4.com
 .solarmovie4k.me
 .solarmovie7k.com
 .solarmovie7k.online
@@ -51760,6 +51839,7 @@
 .solarmoviez.biz
 .solarmoviez.cam
 .solarmoviez.digital
+.solarmoviez.icu
 .solarmoviez.info
 .solarmoviez.me
 .solarmoviez.mobi
@@ -51957,6 +52037,7 @@
 .spacesp-lordfilm.ru
 .spacesu-lordfilm.ru
 .spacetradersapi-chatbox.herokuapp.com
+.spacewarez.com
 .spaider.net
 .spain-krimi-serialy-lordfilm.cyou
 .spain-serialy-molodezh-lordfilm.cyou
@@ -52675,7 +52756,6 @@
 .strcloud.link
 .stream-123movies.com
 .stream-complet.fr
-.stream-vf.co
 .stream-zone.live
 .stream.allsprk.tv
 .stream.rodrixtv.info
@@ -52798,11 +52878,11 @@
 .streamhls.click
 .streamhls.to
 .streamhunter.net
-.streamhunter.to
 .streamhunters.com
 .streamhunters.top
 .streami.su
 .streaming-academy.online
+.streaming-community-hd.com
 .streaming-community.academy
 .streaming-community.actor
 .streaming-community.agency
@@ -52901,6 +52981,7 @@
 .streaming-community.school
 .streaming-community.science
 .streaming-community.singles
+.streaming-community.solar
 .streaming-community.solutions
 .streaming-community.spot
 .streaming-community.study
@@ -52997,6 +53078,7 @@
 .streamingcommunity.family
 .streamingcommunity.florist
 .streamingcommunity.foo
+.streamingcommunity.football
 .streamingcommunity.forum
 .streamingcommunity.fun
 .streamingcommunity.garden
@@ -53125,6 +53207,7 @@
 .streamingcommunityz.email
 .streamingcommunityz.energy
 .streamingcommunityz.enterprises
+.streamingcommunityz.esq
 .streamingcommunityz.events
 .streamingcommunityz.exchange
 .streamingcommunityz.expert
@@ -53145,6 +53228,7 @@
 .streamingcommunityz.gratis
 .streamingcommunityz.green
 .streamingcommunityz.gripe
+.streamingcommunityz.group
 .streamingcommunityz.hair
 .streamingcommunityz.haus
 .streamingcommunityz.health
@@ -53160,6 +53244,7 @@
 .streamingcommunityz.international
 .streamingcommunityz.investments
 .streamingcommunityz.jetzt
+.streamingcommunityz.kids
 .streamingcommunityz.kim
 .streamingcommunityz.kitchen
 .streamingcommunityz.land
@@ -53180,7 +53265,6 @@
 .streamingcommunityz.luxe
 .streamingcommunityz.markets
 .streamingcommunityz.mba
-.streamingcommunityz.me
 .streamingcommunityz.media
 .streamingcommunityz.meme
 .streamingcommunityz.men
@@ -53202,6 +53286,8 @@
 .streamingcommunityz.online
 .streamingcommunityz.ooo
 .streamingcommunityz.org
+.streamingcommunityz.organic
+.streamingcommunityz.page
 .streamingcommunityz.partners
 .streamingcommunityz.parts
 .streamingcommunityz.party
@@ -53231,6 +53317,7 @@
 .streamingcommunityz.sale
 .streamingcommunityz.sarl
 .streamingcommunityz.sbs
+.streamingcommunityz.school
 .streamingcommunityz.shiksha
 .streamingcommunityz.shop
 .streamingcommunityz.singles
@@ -53323,6 +53410,7 @@
 .streamm4u.eu
 .streamm4u.fit
 .streamm4u.garden
+.streamm4u.life
 .streamm4u.living
 .streamm4u.lol
 .streamm4u.me
@@ -53503,6 +53591,7 @@
 .stresser.world
 .stressy.org
 .strickkiste.org
+.strickkiste.shop
 .strikeout.im
 .striker-lordfilm.ru
 .strikes-lordfilm.ru
@@ -55234,7 +55323,6 @@
 .thepiratebay.foundation
 .thepiratebay.fyi
 .thepiratebay.gives
-.thepiratebay.homes
 .thepiratebay.icu
 .thepiratebay.in
 .thepiratebay.in.net
@@ -55249,7 +55337,6 @@
 .thepiratebay.org
 .thepiratebay.party
 .thepiratebay.pe
-.thepiratebay.quest
 .thepiratebay.rip
 .thepiratebay.rocks
 .thepiratebay.se
@@ -55503,6 +55590,7 @@
 .timstreams.site
 .timstreams.xyz
 .tinir-lordfilm.ru
+.tinker-bell-lordfilm.cam
 .tiny-repacks.win
 .tinyzone.tv
 .tinyzonetv.cc
@@ -55853,6 +55941,7 @@
 .torrent-soudan.jp
 .torrent-space.com
 .torrent-stats.info
+.torrent-stl.vip
 .torrent-stream.club
 .torrent-tok.ru
 .torrent-tracker.hama3.net
@@ -55872,6 +55961,7 @@
 .torrent.burgas.org
 .torrent.by
 .torrent.cafe
+.torrent.chat
 .torrent.com.mx
 .torrent.ee
 .torrent.email
@@ -55888,6 +55978,7 @@
 .torrent.janemusic.org
 .torrent.jiwang.cc
 .torrent.land
+.torrent.lt
 .torrent.media
 .torrent.movie
 .torrent.mp3quran.net
@@ -55967,7 +56058,6 @@
 .torrent9.website
 .torrent9.wiki
 .torrent9.win
-.torrent9.work
 .torrent911-support.com
 .torrent911.bid
 .torrent911.cfd
@@ -56017,6 +56107,7 @@
 .torrentauth.xyz
 .torrentautomation.ca
 .torrentautosale.com
+.torrentaxis.com
 .torrentazos.com
 .torrentb.com
 .torrentb.site
@@ -56468,6 +56559,7 @@
 .torrentiancowgc.lat
 .torrenticity.com
 .torrentify.site
+.torrentigo.net
 .torrentin.com
 .torrentincubator.africa
 .torrentindex.xyz
@@ -57660,6 +57752,7 @@
 .tracker.ilibr.org
 .tracker.imgoingto.icu
 .tracker.iochimari.moe
+.tracker.iperson.xyz
 .tracker.ipfsscan.io
 .tracker.ipv6tracker.org
 .tracker.ipv6tracker.ru
@@ -58241,6 +58334,7 @@
 .tverskaja-lordfilm.art
 .tvhd.tutvlive.site
 .tvids.net
+.tvin-piks-lordfilmi.online
 .tvin-piks-serial-lordfilm.ru
 .tvin-piks-smotret-lordfilm2.ru
 .tvkora-online.com
@@ -58514,7 +58608,6 @@
 .uensdej-lordfilm.cfd
 .uensdej-smotret-lordfilm2.ru
 .uensdey-lordfilm.cfd
-.uensdey-lordfilm.online
 .uenzdej-lordfilm3.ru
 .uenzdey-lordfilm.lol
 .uenzdey-lordfilme.ru
@@ -59107,7 +59200,6 @@
 .usenext.de
 .usepiratebay.xyz
 .usewarez.xyz
-.usfutboldesalon.com
 .ushchele-lordfilme.ru
 .ushchele-smotret-lordfilm.ru
 .ushchelye-lordfilm.ru
@@ -59483,7 +59575,6 @@
 .vegamovies.boats
 .vegamovies.boo
 .vegamovies.bot
-.vegamovies.builders
 .vegamovies.cam
 .vegamovies.camp
 .vegamovies.care
@@ -59818,6 +59909,7 @@
 .vegamoviesnl.casa
 .vegamoviesnl.cc
 .vegamoviesnl.click
+.vegamoviesnl.club
 .vegamoviesnl.cyou
 .vegamoviesnl.in
 .vegamoviesnl.ink
@@ -59834,6 +59926,7 @@
 .vegamoviesnl.wiki
 .vegamoviesnl.work
 .vegamoviesnl.xyz
+.vegamoviesog.com
 .vegamoviesog.site
 .vegamoviesr.cfd
 .vegamoviesr.online
@@ -60092,6 +60185,7 @@
 .victorian-psycho-lordfilm.sbs
 .victorian-psycho-lordfilm.top
 .victoriancrapper.com
+.victorianpsycho-lordfilm.cam
 .victorias-lordfilm.ru
 .victoriau-lordfilm.ru
 .victoriay-lordfilm.ru
@@ -60253,6 +60347,7 @@
 .vinovo.to
 .violent-night-2-lordfilm.sbs
 .violent-night-2-lordfilm.top
+.violent-night-lordfilm.top
 .violetscans.org
 .vip-file.com
 .vip-league.net
@@ -60890,6 +60985,7 @@
 .war-and-peaceis-lordfilm.ru
 .war-and-peaces-lordfilm.ru
 .war-and-peaceu-lordfilm.ru
+.war-dogs-lordfilm.cam
 .war-machine-lordfilm.cam
 .war-machine-lordfilm.homes
 .war-of-tha-worldi-lordfilm.ru
@@ -61128,6 +61224,7 @@
 .wareztv.site
 .wareztvoficial.beer
 .wareztvoficial.lat
+.wareztvoficial.net
 .wareztvpro.com
 .warezujer.com
 .warezukes.com
@@ -61496,7 +61593,6 @@
 .wifi4games.net
 .wifistruggles.com
 .wiflix.bet
-.wiflix.life
 .wiflix.org
 .wiflix.pw
 .wiflix.voto
@@ -61627,6 +61723,7 @@
 .wolf-mesing-lordfilms.ru
 .wolf-messing-lordfilms.ru
 .wolf-of-wall-street-lordfilm.ru
+.wolfbits.org
 .wolk-kozlyat-lordfilme.ru
 .wolk-wallstreet-lordfilme.ru
 .wolshebnoe-derewo-lordfilme.ru
@@ -61773,7 +61870,6 @@
 .www123moviesfreez.com
 .www123movieshub.com
 .www2.digitaldistractions.org
-.www2123movies.com
 .www911-odynokaya-zvezda-lordfilm.ru
 .wwwadventure-time-lordfilm.ru
 .wwwbanditskii-peterburg-lordfilms.ru
@@ -62008,7 +62104,6 @@
 .xmovies8-offcial.cyou
 .xmovies8-to.cfd
 .xmovies8.app
-.xmovies8.autos
 .xmovies8.beer
 .xmovies8.bet
 .xmovies8.biz
@@ -62226,6 +62321,7 @@
 .yarostnaya-serial-lordfilm.ru
 .yarrlist.net
 .yasdl.com
+.yashuo.top
 .yasir252.com
 .yassflix.live
 .yassflix.net
@@ -62807,6 +62903,7 @@
 .z-library-ru.com
 .z-library-tr.com
 .z-library-vn.com
+.z-library.academy
 .z-library.app
 .z-library.asia
 .z-library.best
@@ -63139,6 +63236,7 @@
 .zerkkalaa-lordfilm.ru
 .zerkkalla-lordfilm.ru
 .zero-a-d-lordfilm.top
+.zero-ad-lordfilm.cam
 .zero-d-the-birth-of-christ-lordfilm.top
 .zero123movies.com
 .zerocool.has.it
@@ -63379,6 +63477,7 @@
 .zlibraryd.online
 .zlibraryf.ru
 .zlibraryhindi.com
+.zlibraryi.ru
 .zlibrarym.ru
 .zlibraryp.ru
 .zlibrarys.ru
@@ -63564,7 +63663,6 @@
 .zone-telechargement.today
 .zone-telechargement.top
 .zone-telechargement.tours
-.zone-telechargement.town
 .zone-telechargement.vin
 .zone-telechargement.website
 .zone-telechargement.win
