@@ -10054,6 +10054,7 @@
 +.automotive-business.vodafone.com
 +.automotive.autodeskcommunications.com
 +.automotive.kangan.edu.au
++.autoooze.com
 +.autoowns.com
 +.autotrack.studyquicks.com
 +.autspe.notino.hr
@@ -18165,6 +18166,7 @@
 +.d276.ourmidland.com
 +.d28082025.entrelogik.com.br
 +.d2c-lp.mobilefirst.digital
++.d2c.aws.amazon.com
 +.d2c.dr-wack.com
 +.d2c.ne.jp
 +.d2cli4kgl5uxre.cloudfront.net
@@ -29870,6 +29872,7 @@
 +.exhibition.edm.globalsources.com
 +.exhibitsneeze.com
 +.existholistic.com
++.existingwell.com
 +.exitbee.com
 +.exitblocked.com
 +.exitmonitor.com
@@ -29952,6 +29955,7 @@
 +.extralocker.com
 +.extramilefloorcare.ericksonbuilt.com
 +.extramonies.com
++.extrataco.com
 +.extrawatch.com
 +.extreme-dm.com
 +.extreme-ip-lookup.com
@@ -30669,6 +30673,7 @@
 +.fibqxe.lagrandeepicerie.com
 +.fibroid-gtm.dominionvascularspecialist.com
 +.fibvg.mathishome.com
++.fictioncoop.com
 +.fidelity.activate.ensighten.com
 +.fidri.hireagogetter.com
 +.fie.alldent-zahnzentrum-dresden.de
@@ -30741,6 +30746,7 @@
 +.finance.siemens-info.com
 +.finance.stockwire.de
 +.financefear.com
++.financegrab.com
 +.financepunch.com
 +.financialeducation-info.uchicago.edu
 +.financialservices.nada.org
@@ -31229,6 +31235,7 @@
 +.fly.studia-online.pl
 +.flyflightstar.com
 +.flyingfish.whoisrepresented.org
++.flyrighttees.com
 +.flystranger.com
 +.flysupercars.com
 +.flyyoung.net
@@ -31306,6 +31313,7 @@
 +.foco.veteranodaspromos.com.br
 +.focus.biggsuccess.com
 +.focus.met.vgwort.de
++.focusedrider.com
 +.focusfitwear.com
 +.foffz.cameraintelligence.com
 +.fogrm.macduggal.com
@@ -31447,6 +31455,7 @@
 +.forpci3.siege-corp.com
 +.fortbeach.com
 +.forter.com
++.forthsocial.com
 +.fortnitechat.site
 +.fortunatemark.com
 +.fortyninemaps.com
@@ -31913,7 +31922,9 @@
 +.friendbuy.com
 +.friendlycrayon.com
 +.friendlyfold.com
++.friendlylook.com
 +.frihcl.jothencosmetics.com
++.friskyfever.com
 +.fritq.thatasset.com
 +.friwft.vox.pl
 +.frkdu.minibardelivery.com
@@ -32055,6 +32066,7 @@
 +.fujifilmdb.fujifilmdiosynth.com
 +.fulcvivy.bernies.store
 +.fulcvivy.trybernie.com
++.fullpeek.com
 +.fullrestore.net
 +.fullstory.com
 +.fully.bregje.nl
@@ -32070,8 +32082,10 @@
 +.functionalfeather.com
 +.functions.raabkarcher.de
 +.fund.eloqua.org
++.fundguidebook.com
 +.fundraising.centuryresources.com
 +.fundraising.vogelschutz-komitee.de
++.fundsrevealed.com
 +.funil.webjasper.com.br
 +.funkpit.com
 +.funnel.olivegroveoundle.co.uk
@@ -32080,6 +32094,7 @@
 +.funneld.com
 +.funny.grupomontalvao.com.br
 +.funny.shopvalley.fr
++.funnyhobby.com
 +.funoverbored.com
 +.funoverflow.com
 +.funsdata.com
@@ -32536,6 +32551,7 @@
 +.garn.garnspecialisten.dk
 +.garn.garnspecialisten.se
 +.garn.garnspesialisten.no
++.garterbox.com
 +.gary.altsuperstore.com
 +.gas-sensing.spec-sensors.com
 +.gas.adsdomaintracking.com
@@ -33366,6 +33382,7 @@
 +.globalapi.ad.xiaomi.com
 +.globalbanking.wolterskluwer.com
 +.globalcommunications.sc.com
++.globalgloss.com
 +.globalorders.net
 +.globalservices.conde.digital
 +.globalsiteanalytics.com
@@ -55284,8 +55301,8 @@
 +.log.rmp.rakuten.co.jp
 +.log.rutube.ru
 +.log.scanqrcodedesign.live
-+.log.shortbread.analytics.console.aws.a2z.com
 +.log.shortbread.aws.dev
++.log.shortbread.console.api.aws
 +.log.shufoo.net
 +.log.sina.cn
 +.log.smartclearpro.com
@@ -56605,6 +56622,7 @@
 +.manilazoo.com
 +.maniteka.com
 +.manrm.greencompassglobal.com
++.mansempire.com
 +.manufacturing.autodeskcommunications.com
 +.manus-analytics.com
 +.manydiamonds.com
@@ -65680,6 +65698,7 @@
 +.monitoring.medizinbedarf.eu
 +.monitoring.paw-wow.de
 +.monitoring.rottne.com
++.monitoring.senpai.house
 +.monitoring.youronlinechoices.com
 +.monitus.net
 +.monkey.colinjohnston.com
@@ -67339,6 +67358,7 @@
 +.next.maispassagens.com.br
 +.next.nextdoorbaby.com
 +.nextclick.pl
++.nextfemale.com
 +.nextjscms-sgtm-staging.1800gotjunk.com
 +.nextjscms-sgtm.1800gotjunk.com
 +.nextsmarty.com
@@ -69935,6 +69955,7 @@
 +.pa.alyverx.com
 +.pa.belantis.de
 +.pa.bellewaerde.be
++.pa.cdn.uis.awsstatic.com
 +.pa.centrefrance.com
 +.pa.centrefrance.com.cdn.cloudflare.net
 +.pa.cfelicio.com
@@ -72192,6 +72213,7 @@
 +.pos.baidu.com
 +.posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 +.posgrados.unisabana.edu.co
++.poshtubs.com
 +.positional-bucket.com
 +.positional.ai
 +.positiva.limpacrm.com.br
@@ -72599,6 +72621,7 @@
 +.prlik.site
 +.prmtch.com
 +.prmuemtg.kruuse.com
++.prmutv.co
 +.prnetwork.de
 +.prnx.net
 +.prnzxf.glamira.se
@@ -73272,6 +73295,7 @@
 +.px.srvcs.tumblr.com
 +.px.staticfiles.at
 +.px.ucweb.com
++.px.washingtonpost.com
 +.px.wpk.quark.cn
 +.px.za.zaloapp.com
 +.pxaction.com
@@ -75522,6 +75546,7 @@
 +.rota.joaoescalante.com.br
 +.roterfaden.naehmaschinen.com
 +.roterfaden.naehwelt-flach.de
++.rotproof.com
 +.rottenray.com
 +.rotunda.ncsl.org
 +.roupas.leveeconfortavel.com.br
@@ -75769,6 +75794,7 @@
 +.rt.healthchoices4seniors.com
 +.rt.healthttpure.online
 +.rt.healthvswzkitchen.online
++.rt.hwupgrade.it
 +.rt.improvetechlife.com
 +.rt.jbnaturals.com
 +.rt.jizzy.app
@@ -86726,6 +86752,7 @@
 +.shops.lids.ca
 +.shopserver.glamourladyshop.com
 +.shopserver.prfernandobranco.com
++.shortbread.analytics.console.aws.a2z.com
 +.shortener.np6.com
 +.shovon.zelonii.com
 +.show.afrobeatstotheworld.com
@@ -86735,6 +86762,7 @@
 +.show.gruppedrei.com
 +.show.kbb.co.uk
 +.show.tissueworld.com
++.showntour.com
 +.shows.anticipate-event.com
 +.shows.anticipate-london.com
 +.showsteel.com
@@ -92290,6 +92318,7 @@
 +.sn.www.flooringtoolsonline.co.uk
 +.sn.www.tejalchopra.com
 +.snack.foodboom.ua
++.snackmittens.com
 +.snacksalive.com
 +.snacktoken.com
 +.snakenecklace.com
@@ -93149,6 +93178,7 @@
 +.spicevikings.com
 +.spicy.timeflic.com
 +.spicyframes.com
++.spicyprints.com
 +.spider-mich.com
 +.spider-tracker.xiaohongshu.com
 +.spider.capricciocolumbus.org
@@ -112634,6 +112664,7 @@
 +.summary.bookoffonline.co.jp
 +.summer.meblemakarowski.pl
 +.summerobject.com
++.summerroofer.com
 +.summit.edm.globalsources.com
 +.summit.ubm-licensing.com
 +.sumo.floot.com
@@ -116510,6 +116541,7 @@
 +.themangotea.com
 +.themegoats.com
 +.themepicker.com
++.themerun.com
 +.thepetcube.com
 +.thepolorvision-ss.checkoutera.com
 +.thepowerstones.com
@@ -117383,6 +117415,7 @@
 +.tools.ricoh.ie
 +.tools.ricoh.no
 +.tools.rottne.com
++.tools.shortbread.panorama.console.api.aws
 +.tools.velpa.pl
 +.toorl.sheex.com
 +.top-bloggers.com
@@ -126569,6 +126602,7 @@
 +.voicefive.com
 +.voicepins.com
 +.voicewinds.com
++.voidcolor.com
 +.voidgoo.com
 +.voipytecnologia.net.mydays.de
 +.voiqe.nursinghomeabusecenter.com
@@ -128541,6 +128575,7 @@
 +.workforce-optimization.insperity.com
 +.workforcetrends.advancedtech.com
 +.workhorsefunds.com
++.workingeagle.com
 +.workoperation.com
 +.workplace.ricoh.co.uk
 +.workplace.ricoh.de
