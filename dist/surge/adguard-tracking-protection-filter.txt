@@ -1570,6 +1570,7 @@
 .fbthirdpartypixel.com
 .tracking.parte.com
 .permutive.app
+.prmutv.co
 .f.sen.seg.br
 .stat-feedot.ru
 .analytics.kkb.com.tr
@@ -117519,6 +117520,10 @@
 .tagman.britishairways.com
 .ct.pinterest.com
 .incoming.telemetry.mozilla.org
+.pa.cdn.uis.awsstatic.com
+.monitoring.senpai.house
+.px.washingtonpost.com
+.rt.hwupgrade.it
 .matomo.5element.by
 .snap.licdn.com
 .px.srvcs.tumblr.com
@@ -124448,8 +124453,11 @@
 .stat.pravdafrance.com
 .telemetry.dzen.ru
 .gtm.temu.com
-.log.shortbread.analytics.console.aws.a2z.com
+.log.shortbread.console.api.aws
 .log.shortbread.aws.dev
+.shortbread.analytics.console.aws.a2z.com
+.tools.shortbread.panorama.console.api.aws
+.d2c.aws.amazon.com
 .minerva.devices.a2z.com
 .s.pie.org
 .t.pie.org
@@ -128546,6 +128554,7 @@
 .autoeffort.com
 .automaticside.com
 .automaticturkey.com
+.autoooze.com
 .autoowns.com
 .availablerest.com
 .avalonalbum.com
@@ -129263,6 +129272,7 @@
 .executeknowledge.com
 .exhibitsneeze.com
 .existholistic.com
+.existingwell.com
 .exitblocked.com
 .expansioneggnog.com
 .expertfang.com
@@ -129272,6 +129282,7 @@
 .extraliner.com
 .extralocker.com
 .extramonies.com
+.extrataco.com
 .exuberantedge.com
 .fabcharting.com
 .fabledglory.com
@@ -129328,6 +129339,7 @@
 .feralfop.com
 .fewjuice.com
 .fewkittens.com
+.fictioncoop.com
 .fieldconfig.com
 .figsprotein.com
 .figurehunter.net
@@ -129339,6 +129351,7 @@
 .finalleague.com
 .finaloptics.com
 .financefear.com
+.financegrab.com
 .financepunch.com
 .findcalculator.com
 .findpenny.com
@@ -129391,10 +129404,12 @@
 .flutteringfireman.com
 .fluxdecor.com
 .flyflightstar.com
+.flyrighttees.com
 .flystranger.com
 .flysupercars.com
 .flyyoung.net
 .focalvocabulary.com
+.focusedrider.com
 .focusfitwear.com
 .folderplan.com
 .followborder.com
@@ -129411,6 +129426,7 @@
 .forgetfulflowers.com
 .forgetfulsnail.com
 .fortbeach.com
+.forthsocial.com
 .fortunatemark.com
 .fortyninemaps.com
 .forwardslashetc.com
@@ -129432,6 +129448,8 @@
 .friedone.com
 .friendlycrayon.com
 .friendlyfold.com
+.friendlylook.com
+.friskyfever.com
 .frogator.com
 .fronttoad.com
 .frozekitchen.com
@@ -129441,11 +129459,15 @@
 .fuelfever.net
 .fuelinspector.com
 .fuelreaction.com
+.fullpeek.com
 .fullrestore.net
 .fumblingform.com
 .functionalcrown.com
 .functionalfeather.com
+.fundguidebook.com
+.fundsrevealed.com
 .funkpit.com
+.funnyhobby.com
 .funoverbored.com
 .funoverflow.com
 .funtoyplanet.com
@@ -129461,6 +129483,7 @@
 .gamerone.net
 .gammamaximum.com
 .gardenovens.com
+.garterbox.com
 .gaslessgrapes.com
 .gaudyairplane.com
 .gearbubbles.com
@@ -129495,6 +129518,7 @@
 .glisteningguide.com
 .glisteningsign.com
 .glitteringbrook.com
+.globalgloss.com
 .globalorders.net
 .globeaqua.com
 .gloomyseason.com
@@ -129890,6 +129914,7 @@
 .manateemotors.com
 .mangamad.com
 .manilazoo.com
+.mansempire.com
 .manydiamonds.com
 .manyfishes.com
 .mapbasin.com
@@ -130050,6 +130075,7 @@
 .newscompiler.com
 .newsuccesssecret.com
 .newsvehicles.com
+.nextfemale.com
 .nextsmarty.com
 .nexttopchef.com
 .nicefollows.com
@@ -130271,6 +130297,7 @@
 .popmixradio.com
 .popplantation.com
 .porksoda.com
+.poshtubs.com
 .possibleboats.com
 .possiblepencil.com
 .potatoinvention.com
@@ -130494,6 +130521,7 @@
 .rollconnection.com
 .roosteasy.com
 .roseincome.com
+.rotproof.com
 .rottenray.com
 .routebug.com
 .rovememoirs.com
@@ -130644,6 +130672,7 @@
 .shockinggrass.com
 .shockingship.com
 .shoeboxclubhouse.com
+.showntour.com
 .showsteel.com
 .shredform.com
 .shredquiz.com
@@ -130717,6 +130746,7 @@
 .smoggysongs.com
 .smoggystation.com
 .smoketester.com
+.snackmittens.com
 .snacksalive.com
 .snacktoken.com
 .snakenecklace.com
@@ -130789,6 +130819,7 @@
 .spicesonwheels.com
 .spicevikings.com
 .spicyframes.com
+.spicyprints.com
 .spiffymachine.com
 .spirebaboon.com
 .spiredevelop.com
@@ -130918,6 +130949,7 @@
 .suggestionbridge.com
 .sulkycook.com
 .summerobject.com
+.summerroofer.com
 .sunflaggroup.com
 .sunlong.net
 .sunnylettings.com
@@ -131018,6 +131050,7 @@
 .themangotea.com
 .themegoats.com
 .themepicker.com
+.themerun.com
 .thepetcube.com
 .thepowerstones.com
 .therapeuticcars.com
@@ -131216,6 +131249,7 @@
 .vocalsure.com
 .voicepins.com
 .voicewinds.com
+.voidcolor.com
 .voidgoo.com
 .volatileprofit.com
 .volatilevessel.com
@@ -131312,6 +131346,7 @@
 .wordchip.com
 .wordsthatfit.com
 .workhorsefunds.com
+.workingeagle.com
 .workoperation.com
 .workplacelight.com
 .workwithdrones.com
